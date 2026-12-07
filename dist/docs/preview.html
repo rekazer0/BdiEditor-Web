@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>画布与交互预览 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html" aria-current="page">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>画布与交互预览</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html" aria-current="page">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>画布与交互预览</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#设备-方向和外观">设备、方向和外观</a></li>
+<li><a href="#缩放-平移和背景">缩放、平移和背景</a></li>
+<li><a href="#全局预览和图层预览">全局预览和图层预览</a></li>
+<li><a href="#模拟输入-候选栏和气泡">模拟输入、候选栏和气泡</a></li></ul></details>
+      <article class="docs-prose">
+<h1>画布与交互预览</h1>
+<p>改皮肤前先学会切换查看方式。编辑模式用于选中和修改；交互预览用于验证外观、按键状态和部分页面切换。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/device-preview.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：设备预览 · 在手机外框中观察键盘与屏幕的相对大小"><img src="../assets/docs/device-preview.webp" alt="应用的设备预览，在 iPhone 模型里显示九键皮肤" title="设备预览 · 在手机外框中观察键盘与屏幕的相对大小" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>设备预览 · 在手机外框中观察键盘与屏幕的相对大小</figcaption>
+</figure>
+
+<h2 id="设备-方向和外观">设备、方向和外观</h2>
+<p>用设备菜单切换裸键盘或手机模型。模型包括 iPhone、Pixel、小米和 Galaxy 等选项，可用于比较屏幕比例、安全区和键盘位置。切换竖屏/横屏、浅色/深色以及可用的皮肤状态后，都应再检查一次预览。</p>
+<h2 id="缩放-平移和背景">缩放、平移和背景</h2>
+<p>用「缩小」「放大」按钮调整比例，点击中间的适配按钮恢复可见范围。桌面双击该按钮切换锁定。解锁后可用滚轮缩放，按住空格拖动画布。手机可双指缩放和平移，在画布选项找适配。棋盘格适合看透明区，浅色或深色背景适合对照边缘。辅助线与安全区用于查看对齐和屏幕边界。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：在全局布局、设备预览、按下效果和深色之间切换</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/preview-demo.gif" alt="操作动图：动图：在全局布局、设备预览、按下效果和深色之间切换" loading="lazy" decoding="async">
+</details>
+
+<h2 id="全局预览和图层预览">全局预览和图层预览</h2>
+<ul>
+<li>**全局预览：**一次浏览多个布局，快速发现明暗或布局之间不一致的地方。用方向键移动选择，进入布局后可继续编辑。</li>
+<li>**平铺与 3D 图层：**将键盘背景、按键背景和各前景槽位分开查看。平铺用来找素材，3D 用来观察叠放关系；音效和动画不单独成层。显隐和旋转不会修改皮肤。选层、编辑和替换方法见<a href="layers.html">图层预览与编辑</a>。</li>
+</ul>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/preview-menu.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：用画布下角的预览模式菜单切换查看方式。"><img src="../assets/docs/preview-menu.webp" alt="预览模式菜单包含默认、全局、图层和 3D 图层四种入口" title="用画布下角的预览模式菜单切换查看方式。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>用画布下角的预览模式菜单切换查看方式。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/preview-overview.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：全局预览可以对照多个布局。点格子或用方向键换当前布局，按空格进入。"><img src="../assets/docs/preview-overview.webp" alt="全局预览以缩略网格显示多个键盘布局" title="全局预览可以对照多个布局。点格子或用方向键换当前布局，按空格进入。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>全局预览可以对照多个布局。点格子或用方向键换当前布局，按空格进入。</figcaption>
+</figure>
+
+<h2 id="模拟输入-候选栏和气泡">模拟输入、候选栏和气泡</h2>
+<p>在「交互预览」试按字母键、数字键和符号键，观察屏幕上的模拟输出；测试普通、按下、高亮、长按和方向滑动。能切换的布局会切换；仅支持记录的动作可看事件提示。候选栏、系统工具和真正的输入结果仍以目标输入法为准。</p>
+<p>在支持开场动画的 BDI／BDS 中，从布局下拉或手机项目侧栏选「开场动画」可播放面板和候选栏的入场效果，结束后返回当前键盘。在顶部状态下拉选择搜索等已有 S 状态，再试按以查看该状态的动作。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>用模拟手机试按 26 键</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/demos/typing.gif" alt="操作动图：用模拟手机试按 26 键" loading="lazy" decoding="async">
+</details>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="mobile.html" class="previous"><small>上一篇</small><strong>移动端操作 <span aria-hidden="true">←</span></strong></a><a href="editing.html"><small>下一篇</small><strong>编辑布局与按键 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#设备-方向和外观">设备、方向和外观</a></li>
+<li><a href="#缩放-平移和背景">缩放、平移和背景</a></li>
+<li><a href="#全局预览和图层预览">全局预览和图层预览</a></li>
+<li><a href="#模拟输入-候选栏和气泡">模拟输入、候选栏和气泡</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>动效、粒子与绑定 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html" aria-current="page">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>动效、粒子与绑定</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html" aria-current="page">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>动效、粒子与绑定</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#预览与调整动效">预览与调整动效</a></li>
+<li><a href="#粒子设计">粒子设计</a></li>
+<li><a href="#应用到按键或组件">应用到按键或组件</a></li>
+<li><a href="#不同格式的限制">不同格式的限制</a></li></ul></details>
+      <article class="docs-prose">
+<h1>动效、粒子与绑定</h1>
+<p>「动画」工作区用来查看或设计变化过程。动画资源和「哪个对象触发它」是两件事：先预览资源，再检查绑定。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/animation-bda.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：动效工作区 · 左侧挑选动效，下方预览时间轴，右侧调参数"><img src="../assets/docs/animation-bda.webp" alt="百度新版皮肤的动画工作区，包含资源列表、画布、时间轴和参数区" title="动效工作区 · 左侧挑选动效，下方预览时间轴，右侧调参数" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>动效工作区 · 左侧挑选动效，下方预览时间轴，右侧调参数</figcaption>
+</figure>
+
+<p>配置案例：<a href="examples.html#%E5%8A%A8%E7%94%BB%E4%B8%8E%E9%9F%B3%E6%95%88">延长淡入动效、给退格键换音效</a>。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/animation-legacy-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：百度旧版动效工作区。选择一个动画，再看画布播放与参数。"><img src="../assets/docs/animation-legacy-annotated.webp" alt="百度经典皮肤的动画界面，左侧为动画列表，下方显示时间轴" title="百度旧版动效工作区。选择一个动画，再看画布播放与参数。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>百度旧版动效工作区。选择一个动画，再看画布播放与参数。</figcaption>
+</figure>
+
+<h2 id="预览与调整动效">预览与调整动效</h2>
+<ol>
+<li>打开「动画」，切到动效类别并选择资源。可播放、暂停、拖动时间轴、循环或用慢放观察细节。</li>
+<li>调整位移、缩放、旋转或透明度等已有参数，以及时长、循环和变换中心。组合动效可分轨检查每段；支持增删和排序的格式提供相应按钮。</li>
+<li>看实际按键或图片是否被裁切，正常、按下、回弹时是否符合预期。</li>
+</ol>
+<h2 id="粒子设计">粒子设计</h2>
+<p>切到「粒子设计」后，分开发射、运动和外观参数。先用较低发射量看范围，再调粒子大小、方向、速度和寿命等可用项。调整后在较小屏幕也试一次，检查粒子是否遮住候选栏或相邻按键。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/animation-particles.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：粒子设计 · 逐项检查发射、运动和外观"><img src="../assets/docs/animation-particles.webp" alt="手心皮肤的粒子设计界面，右侧显示参数，下方显示时间轴" title="粒子设计 · 逐项检查发射、运动和外观" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>粒子设计 · 逐项检查发射、运动和外观</figcaption>
+</figure>
+
+<h2 id="应用到按键或组件">应用到按键或组件</h2>
+<p>在支持绑定的动画工作区切到编辑模式，把动画卡片拖到按键或可用组件上。确认目标和触发方式后应用，再回到交互预览触发一次。也可以先选定目标，聚焦动画卡片并按 <code>Alt + Enter</code>。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/animation-bind.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：选择触发方式后点「应用」。随后可在交互预览测试，也可撤销。"><img src="../assets/docs/animation-bind.webp" alt="动画应用弹窗显示目标按键和可选触发方式" title="选择触发方式后点「应用」。随后可在交互预览测试，也可撤销。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>选择触发方式后点「应用」。随后可在交互预览测试，也可撤销。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从动画列表拖到按键并确认触发方式</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/animation-current-demo.gif" alt="操作动图：动图：从动画列表拖到按键并确认触发方式" loading="lazy" decoding="async">
+</details>
+
+<h2 id="不同格式的限制">不同格式的限制</h2>
+<p>百度旧版、百度新版和手心使用不同的动效配置，能新建、复制、编辑的项目不一定相同。搜狗原包若已有按键动画，可以编辑其配置，实际播放到目标输入法验证。经典百度皮肤若配置了开场动画，概览可出现对应的「开场动画」预览入口。在资源、源文件和动画面板中分别检查动画用到的图片、配置及触发结果。跨格式导出前务必读降级提示，复杂动效应保留原格式副本。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="resources.html" class="previous"><small>上一篇</small><strong>图片、样式与音效 <span aria-hidden="true">←</span></strong></a><a href="source.html"><small>下一篇</small><strong>源文件与代码编辑 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#预览与调整动效">预览与调整动效</a></li>
+<li><a href="#粒子设计">粒子设计</a></li>
+<li><a href="#应用到按键或组件">应用到按键或组件</a></li>
+<li><a href="#不同格式的限制">不同格式的限制</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

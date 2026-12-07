@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>快速上手 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html" aria-current="page">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>快速上手</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html" aria-current="page">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>快速上手</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#1-新建或打开皮肤">1. 新建或打开皮肤</a></li>
+<li><a href="#2-选中按键并修改">2. 选中按键并修改</a></li>
+<li><a href="#3-试按并保存">3. 试按并保存</a></li></ul></details>
+      <article class="docs-prose">
+<h1>快速上手</h1>
+<p>用小米统一圆角模板调整一个键，试按后另存一份。</p>
+<h2 id="1-新建或打开皮肤">1. 新建或打开皮肤</h2>
+<p>在键设的「文件」工作区选择内置模板「小米统一圆角」；已有皮肤时点「打开皮肤…」。手机先点「新建皮肤」才会显示模板列表。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-files-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：在「文件」中打开皮肤或点击一张模板卡片。"><img src="../assets/docs/desk-files-annotated.webp" alt="桌面文件工作区显示打开皮肤、最近记录和内置模板" title="在「文件」中打开皮肤或点击一张模板卡片。" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>在「文件」中打开皮肤或点击一张模板卡片。</figcaption>
+</figure>
+
+<h2 id="2-选中按键并修改">2. 选中按键并修改</h2>
+<ol>
+<li>在「概览」画布工具栏中央的下拉框选择「拼音 9 键」。切到「编辑模式」，在图层选择器里选「整体」。</li>
+<li>点画布里的 <strong>JKL</strong>，右侧切成按键检查器。在「布局」找到宽度，小幅增大。看相邻键之间是否重叠。</li>
+<li>点击「撤销」可恢复原尺寸。若只想移动 <strong>JKL</strong> 的字或图标，先用 <a href="layers.html">Tab 或手机横滑切到对应前景层</a>。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-key.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：在「整体」中选中 JKL，右边修改宽度会影响整个按键。"><img src="../assets/docs/desk-key.webp" alt="九键画布选中 JKL，检查器显示可编辑的按键位置与尺寸" title="在「整体」中选中 JKL，右边修改宽度会影响整个按键。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>在「整体」中选中 JKL，右边修改宽度会影响整个按键。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从选模板到修改一个按键的宽度</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/start-demo.gif" alt="操作动图：动图：从选模板到修改一个按键的宽度" loading="lazy" decoding="async">
+</details>
+
+<p>开启保存源码后，从模板新建会创建独立源码目录，之后可从「我的皮肤」继续编辑。</p>
+<p>手机打开皮肤后先进入交互预览，点「开始编辑」，在上方点选按键，下方查看属性。</p>
+<h2 id="3-试按并保存">3. 试按并保存</h2>
+<p>切到「交互预览」点刚编辑的按键，观察按下状态。画布顶部也可切换设备模型、方向、皮肤明暗和可用状态。用「分享 → 分享与导出」选择当前格式，点「另存为」并指定一个新文件名。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/device-preview.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：在交互预览里检查屏幕比例、按下状态及颜色。"><img src="../assets/docs/device-preview.webp" alt="设备预览中按键位于真实比例的手机模型底部" title="在交互预览里检查屏幕比例、按下状态及颜色。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>在交互预览里检查屏幕比例、按下状态及颜色。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：换设备预览、试按和检查深色外观</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/preview-demo.gif" alt="操作动图：动图：换设备预览、试按和检查深色外观" loading="lazy" decoding="async">
+</details>
+
+<p>需要给其他输入法使用时，先查看<a href="exporting.html#%E8%BD%AC%E6%8D%A2%E6%88%90%E5%85%B6%E4%BB%96%E6%A0%BC%E5%BC%8F">可选导出格式和转换差异</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="./" class="previous"><small>上一篇</small><strong>认识 KeySkin <span aria-hidden="true">←</span></strong></a><a href="workspace.html"><small>下一篇</small><strong>界面总览 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#1-新建或打开皮肤">1. 新建或打开皮肤</a></li>
+<li><a href="#2-选中按键并修改">2. 选中按键并修改</a></li>
+<li><a href="#3-试按并保存">3. 试按并保存</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

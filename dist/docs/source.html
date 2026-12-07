@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>源文件与代码编辑 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html" aria-current="page">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>源文件与代码编辑</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html" aria-current="page">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>源文件与代码编辑</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#浏览和整理源文件">浏览和整理源文件</a></li>
+<li><a href="#在检查器定位配置">在检查器定位配置</a></li>
+<li><a href="#查找-替换和补全">查找、替换和补全</a></li></ul></details>
+      <article class="docs-prose">
+<h1>源文件与代码编辑</h1>
+<p>「源代码」工作区同时提供皮肤包的目录和当前文件编辑器。想查一个对象时，先从画布选中它；想找一个文件时，从源文件树进入。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/source-linked-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：源码联动 · 在画布选中按键后，右侧定位对应配置段"><img src="../assets/docs/source-linked-annotated.webp" alt="百度皮肤源代码与画布联动，选中的按键在配置中高亮" title="源码联动 · 在画布选中按键后，右侧定位对应配置段" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>源码联动 · 在画布选中按键后，右侧定位对应配置段</figcaption>
+</figure>
+
+<p>配置案例：<a href="examples.html#%E6%A8%AA%E7%AB%96%E5%B1%8F%E4%B8%8E%E8%A7%A6%E6%91%B8%E5%8C%BA%E5%9F%9F">通过手心 JSON 调整按键触摸区</a>。</p>
+<h2 id="浏览和整理源文件">浏览和整理源文件</h2>
+<p>打开左侧「源代码」，展开目录并打开文件。配置文本在源码区显示；图片、音频等走相应预览，二进制文件不当成普通文本。用文件的右键菜单检查当前允许的复制、移动、重命名、下载或删除动作，不要对关键配置批量改名后直接覆盖原包。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/source-tree-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：从源文件树选中 INI、JSON 或图片等文件，再查看对应的预览和编辑入口。"><img src="../assets/docs/source-tree-annotated.webp" alt="源代码工作区展示左侧文件树、中间布局画布和右侧代码编辑器" title="从源文件树选中 INI、JSON 或图片等文件，再查看对应的预览和编辑入口。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>从源文件树选中 INI、JSON 或图片等文件，再查看对应的预览和编辑入口。</figcaption>
+</figure>
+
+<h2 id="在检查器定位配置">在检查器定位配置</h2>
+<p>从概览顶部下拉选布局，再选按键或组件，在检查器切到「源代码」。百度旧版可定位对应 INI 段；手心对应 <code>skin.json</code> 或可编辑的 JSON 片段。百度新版应优先用可用的可视化字段修改，不把二进制结构当文本改。编辑后回到画布检查结果，再保存副本。</p>
+<h2 id="查找-替换和补全">查找、替换和补全</h2>
+<p>打开源码区后按 <code>Mod + F</code> 查找。按 <code>Enter</code> / <code>Shift + Enter</code> 跳到下一项 / 上一项；展开替换后，在替换框按 <code>Enter</code> 替换当前项，<code>Mod + Enter</code> 才会全部替换。文本补全启用时，<code>Ctrl + Space</code> 请求建议，用方向键选项、<code>Enter</code> 或 <code>Tab</code> 接受。</p>
+<blockquote>
+<p><strong>批量替换前先验证单项。</strong> 配置文件常有同名字段和跨文件引用；先看当前文件与匹配上下文，避免把其他布局的参数一起改掉。</p>
+</blockquote>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从选中按键定位源码，到文件树中查找配置字段</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/source-demo.gif" alt="操作动图：动图：从选中按键定位源码，到文件树中查找配置字段" loading="lazy" decoding="async">
+</details>
+
+<p>完整的源码区按键与焦点区别见<a href="shortcuts.html#%E6%BA%90%E7%A0%81%E7%BC%96%E8%BE%91%E5%92%8C%E6%9F%A5%E6%89%BE">快捷键与手势</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="animation.html" class="previous"><small>上一篇</small><strong>动效、粒子与绑定 <span aria-hidden="true">←</span></strong></a><a href="tools.html"><small>下一篇</small><strong>批量工具与偏好设置 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#浏览和整理源文件">浏览和整理源文件</a></li>
+<li><a href="#在检查器定位配置">在检查器定位配置</a></li>
+<li><a href="#查找-替换和补全">查找、替换和补全</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

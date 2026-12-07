@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>按模块配置一套皮肤 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html" aria-current="page">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>按模块配置一套皮肤</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html" aria-current="page">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>按模块配置一套皮肤</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#看图认识皮肤的模块">看图认识皮肤的模块</a></li>
+<li><a href="#先确定修改哪一套外观和布局">先确定修改哪一套外观和布局</a></li>
+<li><a href="#皮肤资料和效果预览图">皮肤资料和效果预览图</a></li>
+<li><a href="#键盘面板与整体底图">键盘面板与整体底图</a></li>
+<li><a href="#按键背景-前景和按下效果">按键背景、前景和按下效果</a></li>
+<li><a href="#按键位置-尺寸-文字和手势">按键位置、尺寸、文字和手势</a></li>
+<li><a href="#输入区与输入码">输入区与输入码</a></li>
+<li><a href="#候选栏与首选字">候选栏与首选字</a></li>
+<li><a href="#工具栏-工具按钮和状态提示">工具栏、工具按钮和状态提示</a></li>
+<li><a href="#按键气泡与长按选择条">按键气泡与长按选择条</a></li>
+<li><a href="#符号列表-数字和其他布局">符号列表、数字和其他布局</a></li>
+<li><a href="#手写面板与加高布局">手写面板与加高布局</a></li>
+<li><a href="#图片-图集-字体与共享样式">图片、图集、字体与共享样式</a></li>
+<li><a href="#动画-粒子和按键音效">动画、粒子和按键音效</a></li>
+<li><a href="#保存前逐模块检查">保存前逐模块检查</a></li></ul></details>
+      <article class="docs-prose">
+<h1>按模块配置一套皮肤</h1>
+<p>本章用内置「小米统一圆角」百度经典 <code>.bds</code> 模板，把同一套皮肤从资料、键盘底图、按键一直配到输入区、候选栏、工具按钮和气泡。先从「文件」打开模板，在「概览」顶部的布局下拉选择「拼音 9 键」，切到「编辑模式」。动画另用「OPPO 双色」，声音另用带音效资源的搜狗皮肤演示。</p>
+<h2 id="看图认识皮肤的模块">看图认识皮肤的模块</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/skin-modules-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：一套皮肤由多个模块合成。图中模拟输入 k 后显示候选字，编号对应下表。"><img src="../assets/docs/skin-modules-annotated.webp" alt="皮肤模块图解，编号标出输入码、候选字、键帽、主字角标、面板和工具图标" title="一套皮肤由多个模块合成。图中模拟输入 k 后显示候选字，编号对应下表。" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>一套皮肤由多个模块合成。图中模拟输入 k 后显示候选字，编号对应下表。</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th>图中编号</th>
+<th>模块负责什么</th>
+<th>从哪里配置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 输入区</td>
+<td>显示正在输入的拼音、字母等输入码，设置其文字、背景和偏移。</td>
+<td>编辑模式点输入码区域，在检查器选「输入区」。</td>
+</tr>
+<tr>
+<td>2 候选栏</td>
+<td>显示首选字、普通候选、单元间距和背景。</td>
+<td>点键盘上方整行，在检查器选「候选栏」和相关文字分组。</td>
+</tr>
+<tr>
+<td>3 按键背景</td>
+<td>键帽的底色、边缘、圆角及按下图。</td>
+<td>选「按键背景」层，或在整键检查器选背景样式。</td>
+</tr>
+<tr>
+<td>4 按键前景</td>
+<td>主字、角标、图标和装饰，可放在不同前景槽位。</td>
+<td>用 Tab 或左右滑动找到对应前景，再选素材。</td>
+</tr>
+<tr>
+<td>5 键盘面板</td>
+<td>键盘整体底图、尺寸及面板上的装饰。</td>
+<td>点画布空白处，在「面板」或「图层样式」配置。</td>
+</tr>
+<tr>
+<td>6 候选栏末端</td>
+<td>有输入时可出现展开入口，清空后同一行显示工具图标。</td>
+<td>点上方整行，在检查器选「工具按钮」。</td>
+</tr>
+</tbody>
+</table>
+<p>气泡在按住按键时出现，符号列表、数字键盘、手写等通过各自布局配置。它们与上图一起组成完整皮肤，下面逐项操作。桌面软件区域的用途见<a href="workspace.html#%E6%8C%89%E7%BC%96%E5%8F%B7%E8%AE%A4%E8%AF%86%E7%BC%96%E8%BE%91%E7%95%8C%E9%9D%A2">界面编号图解</a>。</p>
+<h2 id="先确定修改哪一套外观和布局">先确定修改哪一套外观和布局</h2>
+<ol>
+<li>在画布工具栏确认<strong>浅色／深色、竖屏／横屏、布局名称、当前图层、正常／按下状态</strong>。</li>
+<li>桌面通过顶部布局下拉切到九键、26 键、数字、符号或手写面板。手机打开左上角项目侧栏选布局。手机侧栏的「键盘组件」默认折叠，点开后可进入候选栏与工具栏、按键气泡、长按气泡。</li>
+<li>选好对象再看检查器标题和文件路径。当前实例的九键是 <code>py_9.ini</code>，候选栏是 <code>cand1.cnd</code>。源码树中 <code>light/skin/port/</code> 对应包内的 <code>light/port/</code>，<code>dark</code> 是深色，<code>land</code> 是横屏。</li>
+<li>区分布局字段、公共配置和共享样式。布局内明确设置的值覆盖公共配置。改 <code>gen.ini</code> 会影响继承它的布局，改共享样式会影响所有引用该样式的对象。</li>
+</ol>
+<p>本章列出的代码都是<strong>已有配置的局部字段</strong>。在对应段内修改指定行，保留其余内容。位置和尺寸使用皮肤设计坐标，画布缩放百分比只影响屏幕显示大小。</p>
+<h2 id="皮肤资料和效果预览图">皮肤资料和效果预览图</h2>
+<p>桌面在顶部布局下拉选择「皮肤信息」，右侧可查看或修改名称、作者、版本等当前提供的字段。手机从项目侧栏的皮肤资料入口进入。中间的大图是皮肤包附带的效果预览，画布实际外观要回到具体布局查看。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-skin-info.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：皮肤资料和效果预览。选择布局后继续编辑键盘本身。"><img src="../assets/docs/desk-skin-info.webp" alt="皮肤信息页中央展示效果预览图，右侧显示名称、作者和版本" title="皮肤资料和效果预览。选择布局后继续编辑键盘本身。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>皮肤资料和效果预览。选择布局后继续编辑键盘本身。</figcaption>
+</figure>
+
+<p>当前模板 <code>Info.txt</code> 的名称为 <code>小米默认皮肤(键盘模糊版)</code>，作者为 <code>LBeiCheng@酷安寻花问劉</code>。可将名称改成自己的练习版并保存副本，作者信息按实际创作与授权填写。<code>SupportDarkMode=1</code> 表示该包声明支持深色，仍要保留并检查对应深色资源。预览图应与导出后的皮肤相符，可在源文件树定位现有效果图，使用该文件提供的替换入口更新。</p>
+<p><strong>检查结果</strong>时重新打开「皮肤信息」核对文字、图像，再导出重开一次。仅改项目标题时，还应核对资料页和最终导出文件名。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示皮肤信息与布局之间的切换</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/skin-info-demo.gif" alt="操作动图：动图演示皮肤信息与布局之间的切换" loading="lazy" decoding="async">
+</details>
+
+<h2 id="键盘面板与整体底图">键盘面板与整体底图</h2>
+<ol>
+<li>回到「拼音 9 键」，点画布空白处，右侧标题应变为当前面板。进入「面板」查看整体尺寸和背景样式。</li>
+<li>只想更换底图时，切到「键盘背景」层，或在「图层样式」打开键盘背景缩略图，再选「替换」。准备与导出原图同尺寸的 PNG，保留透明区域。</li>
+<li>检查器提示「继承自 gen.ini，替换后仅用于当前布局」时，这次替换会写入当前布局的覆盖配置。要让多个布局共用底图，需沿共享样式或公共配置逐一核对引用。</li>
+</ol>
+<p>当前模板的公共配置包含以下内容。</p>
+<pre><code class="language-ini">[PANEL]
+BACK_STYLE=116
+FORE_STYLE=126
+SIZE=1080,585
+</code></pre>
+<p><code>BACK_STYLE</code> 指向背景样式，<code>FORE_STYLE</code> 指向前景样式，<code>SIZE</code> 是面板宽高。样式编号需要指向包内现有样式。整体高度改变后还要检查每个键的坐标、候选栏和底部图标，按键布局需要一起适配。</p>
+<p>用<a href="layers.html#%E7%94%A8%E5%9B%BE%E5%B1%82%E9%80%89%E6%8B%A9%E5%99%A8%E7%9B%B4%E6%8E%A5%E8%B7%B3%E8%BD%AC">图层选择器图解</a>找到底图，再返回「整体」检查透明边缘和四周空隙。当前模板底图有透明部分，棋盘格会透出。</p>
+<h2 id="按键背景-前景和按下效果">按键背景、前景和按下效果</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-states-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 打开图层样式。② 正常态。③ 按下态。两种状态分别替换。"><img src="../assets/docs/layers-states-annotated.webp" alt="图层样式编号图，分别标出分组入口、正常素材和按下素材" title="① 打开图层样式。② 正常态。③ 按下态。两种状态分别替换。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 打开图层样式。② 正常态。③ 按下态。两种状态分别替换。</figcaption>
+</figure>
+
+<ol>
+<li>图层选「整体」，点 <strong>JKL</strong>。在检查器查看该键的背景与前景样式。当前九键 <code>[KEY5]</code> 使用 <code>BACK_STYLE=118</code> 和 <code>FORE_STYLE=75,195</code>，两个前景引用按顺序对应槽位。</li>
+<li>换键帽就选按键背景，换字样或装饰就选对应前景。桌面点回画布，<code>Tab</code> 前进一层，<code>Shift + Tab</code> 后退一层。手机在画布左滑到下一层、右滑到上一层。看到目标后再点一次素材，确认单选。</li>
+<li>要给整层换图，点面板空白处进入「图层样式」。图中 ② 和 ③ 各自打开素材弹窗，在对应状态替换。要只换一个键，从该键的样式入口操作，并查看是否引用了共享样式。</li>
+<li>只改某一个键时，使用当前格式提供的独立设置或新样式入口，把新样式引用给目标键。编辑共享样式 118 会同时影响其他引用它的键。</li>
+</ol>
+<p><strong>检查结果</strong>时往返查看正常和按下，再到交互预览实际点按。主字、角标和图标应可读，透明边缘应对齐。详细换图步骤见<a href="examples.html#%E7%BB%99%E5%88%A0%E9%99%A4%E9%94%AE%E5%8D%95%E7%8B%AC%E6%8D%A2%E4%B8%80%E5%BC%A0%E6%8C%89%E4%B8%8B%E5%9B%BE">单键按下图案例</a>。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>桌面动图演示 Tab 前进和 Shift + Tab 后退</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-tab-demo.gif" alt="操作动图：桌面动图演示 Tab 前进和 Shift + Tab 后退" loading="lazy" decoding="async">
+</details>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>手机动图演示画布左右滑动切层</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-swipe-demo.gif" alt="操作动图：手机动图演示画布左右滑动切层" loading="lazy" decoding="async">
+</details>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示分别查看正常与按下素材</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-states-demo.gif" alt="操作动图：动图演示分别查看正常与按下素材" loading="lazy" decoding="async">
+</details>
+
+<h2 id="按键位置-尺寸-文字和手势">按键位置、尺寸、文字和手势</h2>
+<table>
+<thead>
+<tr>
+<th>要改的部分</th>
+<th>入口与实际例子</th>
+<th>需要检查的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整个键的位置</td>
+<td>「整体」选 JKL，在「布局」将 X 从 425 改到 429。<code>VIEW_RECT=425,145,230,136</code> 中四个值为 X、Y、W、H。</td>
+<td>JKL 向右移动 4 个设计单位，检查与相邻键的间距。</td>
+</tr>
+<tr>
+<td>整个键的尺寸</td>
+<td>同一检查器修改 W 或 H，观察显示区和触控区关联选项。</td>
+<td>键帽及触控范围与预期一致，手指能准确点中。</td>
+</tr>
+<tr>
+<td>主字与角标</td>
+<td>切到对应前景槽位，选字样或图标，进入该样式的文字、颜色、字体或图片设置。</td>
+<td>普通、按下、深色时均可读，主字和角标各自对齐。</td>
+</tr>
+<tr>
+<td>点击和方向滑动</td>
+<td>整体选键后进入「手势」。当前 JKL 的 <code>CENTER=k</code>、<code>UP=5</code>、<code>LEFT=j</code>、<code>RIGHT=l</code>、<code>DOWN=k</code>。</td>
+<td>交互预览分别点击、上滑、左滑、右滑和下滑，核对模拟输出或事件。</td>
+</tr>
+<tr>
+<td>显示提示与实际动作</td>
+<td>若将上滑动作 <code>UP=5</code> 改成 <code>%</code>，同时检查对应前景或文字提示。</td>
+<td>键上提示与实际动作相符，再用目标输入法真机验证。</td>
+</tr>
+</tbody>
+</table>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/source-linked-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 选中目标键。② 打开关联源码。③ 在对应 KEY 段核对几何、样式和动作。"><img src="../assets/docs/source-linked-annotated.webp" alt="选中 JKL 的源码联动图，标出按键、源码开关和对应 KEY5 段" title="① 选中目标键。② 打开关联源码。③ 在对应 KEY 段核对几何、样式和动作。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 选中目标键。② 打开关联源码。③ 在对应 KEY 段核对几何、样式和动作。</figcaption>
+</figure>
+
+<p>通过关联源码修改时先核对 <code>[KEY5]</code> 标题。不同布局的 <code>KEY5</code> 可对应其他键。几何、文字、手势的更多操作见<a href="editing.html">编辑布局与按键</a>。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示选中按键、修改宽度和撤销</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/start-demo.gif" alt="操作动图：动图演示选中按键、修改宽度和撤销" loading="lazy" decoding="async">
+</details>
+
+<h2 id="输入区与输入码">输入区与输入码</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-input-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 点输入码。② 选输入区分组。③ 背景。④ 输入文字。⑤ 相对位置。"><img src="../assets/docs/modules-input-annotated.webp" alt="输入区配置编号图，标出画布输入码、属性分组、背景、文字前景与位置" title="① 点输入码。② 选输入区分组。③ 背景。④ 输入文字。⑤ 相对位置。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 点输入码。② 选输入区分组。③ 背景。④ 输入文字。⑤ 相对位置。</figcaption>
+</figure>
+
+<ol>
+<li>在「交互预览」点字母键生成模拟输入，本例画布显示 <code>k</code>。回到编辑模式，点图中 ① 的输入码区域。</li>
+<li>在右侧 ②「输入区」中，③ 控制背景，④ 控制输入码前景样式，⑤ 控制偏移位置。图中实际值是背景 127、前景 128、位置 X 0、Y 7。</li>
+<li>若要轻微下移，在现有 <code>gen.ini</code> 的 <code>[INPUT]</code> 将 <code>POS=0,7</code> 改为 <code>POS=0,9</code>。也可在检查器对应位置栏修改。改变公共配置前，查看当前布局是否有自己的 <code>[INPUT]</code> 覆盖。</li>
+</ol>
+<pre><code class="language-ini">[INPUT]
+BACK_STYLE=127
+FORE_STYLE=128
+POS=0,7
+</code></pre>
+<p><strong>检查结果</strong>时输入多几个字符，确认输入码与候选字之间有足够空间，清空输入后再检查无输入状态。回看九键和 26 键，确认公共修改影响的布局符合预期。</p>
+<h2 id="候选栏与首选字">候选栏与首选字</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-candidate-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 选中上方整行。② 打开候选栏分组。③ 改首项留白。④ 调单元宽度。⑤ 核对图标与补丁条目数量。"><img src="../assets/docs/modules-candidate-annotated.webp" alt="候选栏配置编号图，标出上方整行、候选栏分组、首项间距、候选字间距和图标数量" title="① 选中上方整行。② 打开候选栏分组。③ 改首项留白。④ 调单元宽度。⑤ 核对图标与补丁条目数量。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 选中上方整行。② 打开候选栏分组。③ 改首项留白。④ 调单元宽度。⑤ 核对图标与补丁条目数量。</figcaption>
+</figure>
+
+<ol>
+<li>在默认画布的编辑模式，点图中 ① 的上方整行图标，检查器标题显示「候选栏与工具栏」。再点右侧 ②「候选栏」。手机也可从项目侧栏展开「键盘组件」进入。</li>
+<li>本例配置在 <code>cand1.cnd</code>。③「首项间距」原值 18，改为 26 并提交，会同步为 <code>FIRST_GAP=26</code>。④「候选字间距」对应此模板的单元宽度 <code>CELL_W=80</code>。</li>
+<li>整栏背景看 <code>BACK_STYLE=117</code>，普通候选看 <code>FORE_STYLE=160</code>，首选字看 <code>FIRST_FORE=210</code>，候选单元看 <code>CELL_STYLE=120</code>。要改首选字颜色，沿首选字的样式入口修改文字样式，并核对共享引用。</li>
+<li>内边距 <code>PADDING=0,0,149,0</code> 按左、上、右、下排列。右侧留白会给工具区域保留空间。<code>ICON_NUM=4</code> 和 <code>TIP_NUM=1</code> 与现有图标、补丁条目对应。</li>
+</ol>
+<pre><code class="language-ini">[CAND]
+BACK_STYLE=117
+FORE_STYLE=160
+CELL_STYLE=120
+FIRST_GAP=26
+FIRST_FORE=210
+CELL_W=80
+</code></pre>
+<p><strong>检查结果</strong>时打开关联源码确认写入，再回交互预览输入文字，对照首项留白、普通候选和末端工具的位置。编辑器使用模拟候选，真实候选的数量、长度和翻页在目标输入法中验证。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示首项间距 18 改为 26、源码同步并撤销恢复</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/modules-candidate-demo.gif" alt="操作动图：动图演示首项间距 18 改为 26、源码同步并撤销恢复" loading="lazy" decoding="async">
+</details>
+
+<h2 id="工具栏-工具按钮和状态提示">工具栏、工具按钮和状态提示</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-toolbar-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 先选整行。② 切到工具按钮。③ 按钮背景。④ 图标前景。⑤ 尺寸、锚点、位置与动作。"><img src="../assets/docs/modules-toolbar-annotated.webp" alt="工具按钮配置编号图，标出整行入口、工具按钮分组、背景、前景和几何动作" title="① 先选整行。② 切到工具按钮。③ 按钮背景。④ 图标前景。⑤ 尺寸、锚点、位置与动作。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 先选整行。② 切到工具按钮。③ 按钮背景。④ 图标前景。⑤ 尺寸、锚点、位置与动作。</figcaption>
+</figure>
+
+<p>工具栏占用与候选栏相关的区域，在无输入、有候选等状态下可以显示不同内容。这里先选择「工具按钮」里的第一个条目，检查器展示实际 <code>[ICON1]</code>。</p>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>当前值与作用</th>
+<th>配置方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景与前景</td>
+<td><code>BACK_STYLE=122</code> 是背景，<code>FORE_STYLE=115</code> 是四宫格图标。</td>
+<td>用图中 ③／④ 的样式卡替换底图或图标，核对正常和按下状态。</td>
+</tr>
+<tr>
+<td>尺寸</td>
+<td><code>SIZE=118,94</code>。</td>
+<td>在 ⑤ 修改 W、H，检查是否挤占候选字。</td>
+</tr>
+<tr>
+<td>锚点与位置</td>
+<td><code>ANCHOR_TYPE=4</code>，<code>POS=36,-47</code>。位置按当前锚点解释。</td>
+<td>先保留锚点，将 X 36 改为 40 可练习小幅水平移动，再对照预览。</td>
+</tr>
+<tr>
+<td>按键动作</td>
+<td><code>KEY=F31</code>，检查器显示对应动作值。</td>
+<td>需要改变功能时从动作入口选择，并在目标输入法核实其行为。</td>
+</tr>
+<tr>
+<td>显示时机</td>
+<td>当前 <code>PERSIST=1</code>，检查器提供隐藏、无候选、有候选、始终等选项。</td>
+<td>在界面选择需要的时机，分别看清空和输入后的状态。</td>
+</tr>
+</tbody>
+</table>
+<p>整行尺寸在「布局」分组，图标逐项在「工具按钮」分组。已有四个 <code>[ICON]</code> 与一个 <code>[TIP1]</code>，状态提示通过自己的分组及样式配置。<code>[SWITCH]</code> 则分别设置正常／选中背景、文字和内边距。增减条目后需同步数量字段，最后检查整行背景、文字和按钮之间的遮挡。</p>
+<h2 id="按键气泡与长按选择条">按键气泡与长按选择条</h2>
+<p>气泡配置要先找当前布局的实际引用。本例 <code>gen.ini</code> 默认引用 <code>hint1</code>，<code>py_9.ini</code> 覆盖为 <code>hint2</code>，<code>py_26.ini</code> 继承 <code>hint1</code>。因此，练习修改 <code>hint1.pop</code> 时切到「拼音 26 键」检查。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-bubble-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 搜索 hint1.pop。② 核对当前文件。③ 分清 HINT 和 BAR。④／⑤ 分别配置引用的图案。"><img src="../assets/docs/modules-bubble-annotated.webp" alt="气泡源码编号图，标出搜索、当前浅色竖屏文件、HINT 与 BAR 引用和两个图案段" title="① 搜索 hint1.pop。② 核对当前文件。③ 分清 HINT 和 BAR。④／⑤ 分别配置引用的图案。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 搜索 hint1.pop。② 核对当前文件。③ 分清 HINT 和 BAR。④／⑤ 分别配置引用的图案。</figcaption>
+</figure>
+
+<h3 id="桌面从源码找到气泡">桌面从源码找到气泡</h3>
+<ol>
+<li>打开左侧「源代码」，搜索 <code>hint1.pop</code>，在 <code>light/skin/port/</code> 下打开该文件，核对图中 ② 的路径。</li>
+<li><code>[HINT] BACK_ICON=1</code> 选择按键气泡用的图案，<code>[BAR] BACK_ICON=2</code> 选择长按选择条用的图案，<code>CELL_STYLE=557</code> 设置长按单元样式。同一个 POP 文件同时包含这两部分。</li>
+<li>在 <code>[ICON1]</code> 看气泡背景、前景、大小、位置和内边距。原值如下。练习时可将 <code>POS=0,28</code> 的 Y 改为 24，再观察气泡相对按键的偏移。</li>
+</ol>
+<pre><code class="language-ini">[ICON1]
+BACK_STYLE=416
+FORE_STYLE=203
+SIZE=198,190
+POS=0,28
+PADDING=11,15,11,6
+</code></pre>
+<ol start="4">
+<li>长按选择条使用 <code>[ICON2]</code>，当前背景 141、前景 684、大小 <code>377,164</code>、位置 <code>0,7</code>，内边距 <code>31,20,31,40</code>。修改选择条外观时要定位这个图案和其单元样式。</li>
+</ol>
+<h3 id="手机从组件属性找到气泡">手机从组件属性找到气泡</h3>
+<p>打开项目侧栏，先点「键盘组件」展开，再点「按键气泡」或「长按气泡」。把属性分隔线向上拉，在分组选择具体气泡图案，沿背景、前景、尺寸、位置和内边距修改。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-bubble.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：手机气泡属性。向下滚动还能找到位置和内边距。修改前核对标题中的文件名。"><img src="../assets/docs/mobile-bubble.webp" alt="手机从键盘组件进入按键气泡，气泡图案1展示背景416、前景203与尺寸" title="手机气泡属性。向下滚动还能找到位置和内边距。修改前核对标题中的文件名。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>手机气泡属性。向下滚动还能找到位置和内边距。修改前核对标题中的文件名。</figcaption>
+</figure>
+
+<p><strong>检查结果</strong>时在交互预览分别短按并按住字母键，查看气泡文字、选择条、相对位置与边缘裁切。短按气泡看 <code>[HINT]</code> 引用，长按条看 <code>[BAR]</code> 引用。改过 <code>hint1</code> 后再切到九键核对它独立引用的 <code>hint2</code>。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-bubble-preview.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：26 键按住 e 的真实预览。图中是长按选择条，对应 BAR 的图案。"><img src="../assets/docs/modules-bubble-preview.webp" alt="26键交互预览按住e后显示长按气泡及可选字符" title="26 键按住 e 的真实预览。图中是长按选择条，对应 BAR 的图案。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>26 键按住 e 的真实预览。图中是长按选择条，对应 BAR 的图案。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示交互预览、试按和状态变化</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/preview-demo.gif" alt="操作动图：动图演示交互预览、试按和状态变化" loading="lazy" decoding="async">
+</details>
+
+<h2 id="符号列表-数字和其他布局">符号列表、数字和其他布局</h2>
+<p>在顶部下拉分别打开「符号面板」「数字键盘」「26 键数字键盘」等布局。各布局有自己的按键、面板尺寸及列表配置，换了九键的底图后还需逐页检查。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-symbol-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：符号面板的分类与内容容器。实际列表条目需结合配置和目标输入法检查。"><img src="../assets/docs/modules-symbol-annotated.webp" alt="符号面板图解，标出布局入口、分类区、内容区和整体背景尺寸" title="符号面板的分类与内容容器。实际列表条目需结合配置和目标输入法检查。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>符号面板的分类与内容容器。实际列表条目需结合配置和目标输入法检查。</figcaption>
+</figure>
+
+<ul>
+<li><strong>面板背景与尺寸</strong>在 <code>symbol.ini [PANEL]</code>，本例背景样式 2994、大小 <code>1080,703</code>。图中右侧检查器可查看对应值。</li>
+<li><strong>符号列表</strong>在该文件的 <code>[LIST]</code>，当前 <code>CELL_STYLE=560</code>、<code>FORE_STYLE=558</code>、<code>CELL_SIZE=163,134</code>、<code>POS=14,13</code>、<code>PADDING=2,0,2,0</code>。先改一个间距或样式，再检查一屏能容纳多少项。</li>
+<li><strong>九键侧边标点列</strong>在 <code>py_9.ini [LIST]</code>，其 <code>NAMES</code> 是显示名，<code>VALUES</code> 是输出值，两组顺序应对应。当前 <code>CELL_SIZE=163,106</code>、<code>POS=14,1</code>，单元数 4。修改显示符号后核对实际输出。</li>
+<li><strong>更多候选与符号入口</strong>由 <code>[MORE]</code> 的布局引用连接，如 <code>LAYOUT_NAME=sel_ch</code>、<code>SYM_LAYOUT=symbol</code>。检查跳转后能返回键盘。</li>
+<li><strong>英文大小写、网址、笔画等</strong>逐个从下拉进入，在当前布局修改各自的键和状态。根据源文件路径区分同名布局。</li>
+</ul>
+<p><strong>检查结果</strong>时在交互预览尝试符号、数字和返回操作，再到目标输入法查看分类、长列表、翻页及实际输出。</p>
+<h2 id="手写面板与加高布局">手写面板与加高布局</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/modules-handwriting-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：手写面板中大块白色区域是书写区，右侧和下方保留辅助按键。"><img src="../assets/docs/modules-handwriting-annotated.webp" alt="手写面板图解，标出布局入口、书写区域、辅助键和面板整体尺寸" title="手写面板中大块白色区域是书写区，右侧和下方保留辅助按键。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>手写面板中大块白色区域是书写区，右侧和下方保留辅助按键。</figcaption>
+</figure>
+
+<p>选「手写面板」，对应 <code>hw_grid.ini</code>。本例面板是 <code>1080,876</code>，背景样式 116。<code>[KEY1] VIEW_RECT=12,1,881,716</code> 对应书写区，四周还有删除、符号、数字和确认等辅助键。调整时先核对选中对象的段名，修改书写区大小后检查辅助键位置。</p>
+<p>手写使用的 <code>[MORE]</code> 可能指向 <code>sel_ch_h</code>、<code>symbol_h</code> 等加高布局，修改普通符号页后要检查这里引用的页面。编辑器中先核对容器和外观，手写识别与识别结果在目标输入法真机验证。</p>
+<h2 id="图片-图集-字体与共享样式">图片、图集、字体与共享样式</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-atlas-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 工具。② 选中的切片。③ 切片编号。④ 裁切坐标。⑤ 九宫格边距。⑥ 保存。"><img src="../assets/docs/resource-atlas-annotated.webp" alt="图集切片编号图，标出工具、当前裁切、编号、坐标、九宫格与保存" title="① 工具。② 选中的切片。③ 切片编号。④ 裁切坐标。⑤ 九宫格边距。⑥ 保存。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 工具。② 选中的切片。③ 切片编号。④ 裁切坐标。⑤ 九宫格边距。⑥ 保存。</figcaption>
+</figure>
+
+<ol>
+<li>从「资源」查看样式和图片，沿按键的样式引用定位素材。独立图片可替换整图，图集要核对具体切片编号。</li>
+<li>图中 ③ 选择切片，④ 控制在原图里的裁切范围，⑤ 控制拉伸时保留的边缘。为圆角键帽换素材后，在窄键、宽空格键和高回车键分别检查拉伸。</li>
+<li>想统一换整套键帽，就调整共用样式并检查其引用。只换退格键时，建立专用样式并只改退格键的引用，跟做<a href="examples.html#%E5%9B%BE%E7%89%87-%E5%88%87%E7%89%87%E4%B8%8E%E6%8C%89%E4%B8%8B%E6%A0%B7%E5%BC%8F">切片与按下图案例</a>。</li>
+<li>字体由文字样式选择。这个小米模板包内没有附带字体文件，练习先用已有可用字体。需要打包字体时，通过资源入口添加支持的字体，再核对文字样式引用和目标输入法效果。</li>
+</ol>
+<p><strong>检查结果</strong>时查看深浅外观、普通／按下、九键／全键，以及同一素材被哪些其他模块复用。资源操作动图与详细方法见<a href="resources.html">图片、样式与音效</a>。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示从图片资源打开图集与切片</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/resources-demo.gif" alt="操作动图：动图演示从图片资源打开图集与切片" loading="lazy" decoding="async">
+</details>
+
+<h2 id="动画-粒子和按键音效">动画、粒子和按键音效</h2>
+<h3 id="动画与触发绑定">动画与触发绑定</h3>
+<p>小米主例之外，打开内置「OPPO 双色」练习现有动画。进入「动画」，选择组合动画 3，再找其透明度子动画 7。<code>light/port/anim.ini [ANIM7]</code> 的 <code>DURATION=120</code> 可改为 180，表示这条透明度动画延长到 180 ms。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/animation-legacy-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 选资源。② 看播放效果。③ 改时长、组合等参数。④ 查看每个子动画的轨道。"><img src="../assets/docs/animation-legacy-annotated.webp" alt="动画工作区编号图，标出动效资源、预览画布、参数与组合时间轴" title="① 选资源。② 看播放效果。③ 改时长、组合等参数。④ 查看每个子动画的轨道。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 选资源。② 看播放效果。③ 改时长、组合等参数。④ 查看每个子动画的轨道。</figcaption>
+</figure>
+
+<p>在支持绑定的工作区，把动效卡拖到目标按键，选择触发方式并应用。修改共享子动画后，检查所有引用它的组合。粒子从「粒子设计」设置发射、运动和外观，完整示例见<a href="animation.html">动画工作区</a>。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示把动画拖到按键、选择触发方式并应用</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/animation-current-demo.gif" alt="操作动图：动图演示把动画拖到按键、选择触发方式并应用" loading="lazy" decoding="async">
+</details>
+
+<h3 id="包内音效与单键声音">包内音效与单键声音</h3>
+<p>小米主例虽有 <code>Abilities=Sound</code>，包内实际没有声音文件。练习声音时打开带音效资源的搜狗皮肤，在「资源 → 音效」选条目试听，再选目标键到「音效」分组设置默认或单键引用。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-audio.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：从实际存在的声音资源中选择。包内资源和单键引用要一起检查。"><img src="../assets/docs/resource-audio.webp" alt="音效资源页提供声音条目与试听操作" title="从实际存在的声音资源中选择。包内资源和单键引用要一起检查。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>从实际存在的声音资源中选择。包内资源和单键引用要一起检查。</figcaption>
+</figure>
+
+<p>给退格键设专用声音后，分别试按退格键和普通字母键。在目标输入法开启键盘声音后复核。具体配置见<a href="examples.html#%E4%B8%BA%E9%80%80%E6%A0%BC%E9%94%AE%E9%80%89%E6%8B%A9%E4%B8%8D%E5%90%8C%E9%9F%B3%E6%95%88">退格键音效案例</a>。</p>
+<h2 id="保存前逐模块检查">保存前逐模块检查</h2>
+<table>
+<thead>
+<tr>
+<th>检查对象</th>
+<th>怎么验收</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资料与预览</td>
+<td>名称、作者、版本和效果图与这份皮肤相符。</td>
+</tr>
+<tr>
+<td>面板与底图</td>
+<td>四边完整，透明区正常，各布局尺寸正确。</td>
+</tr>
+<tr>
+<td>按键与图层</td>
+<td>整键位置、主字、角标、图标、正常／按下素材都准确。</td>
+</tr>
+<tr>
+<td>点击与手势</td>
+<td>点击、方向滑动和长按的动作与显示提示一致。</td>
+</tr>
+<tr>
+<td>输入区与候选</td>
+<td>输入码、首选字、普通候选、留白和工具按钮互相留出空间。</td>
+</tr>
+<tr>
+<td>气泡</td>
+<td>短按气泡和长按条各自显示正确，检查布局实际引用的 POP 文件。</td>
+</tr>
+<tr>
+<td>其他布局</td>
+<td>数字、符号、英文、手写和返回／跳转可用。</td>
+</tr>
+<tr>
+<td>资源与动画</td>
+<td>无缺失图片、切片或声音引用，动效绑定在正确对象上。</td>
+</tr>
+<tr>
+<td>外观与方向</td>
+<td>逐一检查包中已有的浅色、深色、竖屏、横屏。</td>
+</tr>
+</tbody>
+</table>
+<p>打开「分享与导出」，先另存原格式 <code>.bds</code>，重新打开导出的副本复查。需要其他格式时选择目标平台，读完转换提示后再输出，最后到目标输入法完成实际候选、动作、手写和声音测试。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/export-current-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 选输出格式。② 导出设计稿。③ 核对格式检查。④ 保存或另存皮肤。"><img src="../assets/docs/export-current-annotated.webp" alt="分享导出编号图，标出平台格式、PSD、格式检查和保存按钮" title="① 选输出格式。② 导出设计稿。③ 核对格式检查。④ 保存或另存皮肤。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 选输出格式。② 导出设计稿。③ 核对格式检查。④ 保存或另存皮肤。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示选择格式、查看兼容提示并导出</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/export-current-demo.gif" alt="操作动图：动图演示选择格式、查看兼容提示并导出" loading="lazy" decoding="async">
+</details>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="workspace.html" class="previous"><small>上一篇</small><strong>界面总览 <span aria-hidden="true">←</span></strong></a><a href="layers.html"><small>下一篇</small><strong>图层预览与编辑 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#看图认识皮肤的模块">看图认识皮肤的模块</a></li>
+<li><a href="#先确定修改哪一套外观和布局">先确定修改哪一套外观和布局</a></li>
+<li><a href="#皮肤资料和效果预览图">皮肤资料和效果预览图</a></li>
+<li><a href="#键盘面板与整体底图">键盘面板与整体底图</a></li>
+<li><a href="#按键背景-前景和按下效果">按键背景、前景和按下效果</a></li>
+<li><a href="#按键位置-尺寸-文字和手势">按键位置、尺寸、文字和手势</a></li>
+<li><a href="#输入区与输入码">输入区与输入码</a></li>
+<li><a href="#候选栏与首选字">候选栏与首选字</a></li>
+<li><a href="#工具栏-工具按钮和状态提示">工具栏、工具按钮和状态提示</a></li>
+<li><a href="#按键气泡与长按选择条">按键气泡与长按选择条</a></li>
+<li><a href="#符号列表-数字和其他布局">符号列表、数字和其他布局</a></li>
+<li><a href="#手写面板与加高布局">手写面板与加高布局</a></li>
+<li><a href="#图片-图集-字体与共享样式">图片、图集、字体与共享样式</a></li>
+<li><a href="#动画-粒子和按键音效">动画、粒子和按键音效</a></li>
+<li><a href="#保存前逐模块检查">保存前逐模块检查</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

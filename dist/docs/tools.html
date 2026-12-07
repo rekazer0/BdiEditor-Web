@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>批量工具与偏好设置 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html" aria-current="page">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>批量工具与偏好设置</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html" aria-current="page">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>批量工具与偏好设置</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#面板复制">面板复制</a></li>
+<li><a href="#布局转换">布局转换</a></li>
+<li><a href="#替换键盘样式">替换键盘样式</a></li>
+<li><a href="#ios-26-透明背景适配">iOS 26 透明背景适配</a></li>
+<li><a href="#固定与整理常用工具">固定与整理常用工具</a></li>
+<li><a href="#设置界面">设置界面</a></li></ul></details>
+      <article class="docs-prose">
+<h1>批量工具与偏好设置</h1>
+<p>左侧「工具」处理当前皮肤，可复制或转换布局、适配透明背景，以及固定常用的保存和导出按钮。「设置」改变编辑器和系统集成的偏好。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/tools-current-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：工具面板会根据当前格式、平台和编辑模式启用相应入口。"><img src="../assets/docs/tools-current-annotated.webp" alt="桌面工具面板列出面板复制、布局转换、透明背景适配和保存等入口" title="工具面板会根据当前格式、平台和编辑模式启用相应入口。" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>工具面板会根据当前格式、平台和编辑模式启用相应入口。</figcaption>
+</figure>
+
+<h2 id="面板复制">面板复制</h2>
+<p>在「编辑模式」打开「工具 → 面板复制」，选择复制一个面板或目录范围，核对源、目标和覆盖范围。选择原尺寸或缩放至目标尺寸，确认宽高后点「复制面板」。入口可随格式变化，例如搜狗可复制分辨率目录，手心可复制布局、方向、样式表或整套主题。复制后核对目标布局和外观；改错了可撤销。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/tools-copy.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：面板复制对话框。保留尺寸还是缩放取决于目标布局。"><img src="../assets/docs/tools-copy.webp" alt="面板复制弹窗中可以选择来源、目标和缩放方式" title="面板复制对话框。保留尺寸还是缩放取决于目标布局。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>面板复制对话框。保留尺寸还是缩放取决于目标布局。</figcaption>
+</figure>
+
+<h2 id="布局转换">布局转换</h2>
+<p>在支持布局转换的 BDI、BDS 或 SXI 上打开「工具 → 布局转换」。选择内置模板，或用「上传模板…」加入自己的 BDI、BDS 或 SXI。模板有多个布局时再选一个。核对当前布局后点「更换布局」。自定义模板可在此处管理；内置模板保留供下次使用。转换后检查按键几何、动作和当前皮肤的样式引用。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/tools-conversion.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：布局转换使用所选模板调整当前布局。"><img src="../assets/docs/tools-conversion.webp" alt="布局转换弹窗显示目标布局、模板和应用按钮" title="布局转换使用所选模板调整当前布局。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>布局转换使用所选模板调整当前布局。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从工具窗口进入面板复制与布局转换，再打开画布设置</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/tools-demo.gif" alt="操作动图：动图：从工具窗口进入面板复制与布局转换，再打开画布设置" loading="lazy" decoding="async">
+</details>
+
+<h2 id="替换键盘样式">替换键盘样式</h2>
+<p>在当前界面，将图片拖到可编辑的画布图层，或从<a href="layers.html#%E5%AF%BC%E5%87%BA-%E6%9B%BF%E6%8D%A2%E5%92%8C%E7%B2%98%E8%B4%B4%E7%B4%A0%E6%9D%90">图层标签菜单和检查器预览替换素材</a>。想改共享样式也可从资源列表进入，先判断影响哪些键。要改某一键的按下态，直接打开那一层的「按下」缩略图。</p>
+<h2 id="ios-26-透明背景适配">iOS 26 透明背景适配</h2>
+<p>在「工具」执行「适配 iOS 26」，批量调整皮肤的可适配背景。处理后在当前画布对照浅色、深色和横竖屏，检查键盘与候选栏的透明区域以及按键可读性。要回到处理前，可用撤销。实际透明外观取决于目标系统和输入法。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/tools-ios26.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：处理完成后，检查面板和候选栏的透明区域。"><img src="../assets/docs/tools-ios26.webp" alt="iOS 26 透明背景适配后画布露出底部棋盘格，按键仍然可见" title="处理完成后，检查面板和候选栏的透明区域。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>处理完成后，检查面板和候选栏的透明区域。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：运行 iOS 26 适配，检查结果，再撤销</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/ios26-demo.gif" alt="操作动图：动图：运行 iOS 26 适配，检查结果，再撤销" loading="lazy" decoding="async">
+</details>
+
+<h2 id="固定与整理常用工具">固定与整理常用工具</h2>
+<p>打开「工具」后，将可固定项拖至顶部，或聚焦后按 <code>Alt + Enter</code>。拖动已固定项可重排，也可用 <code>Alt + ← / →</code>。用 <code>F2</code> 进入固定工具编辑，当前项可按 <code>Delete</code> 移除；按 <code>Esc</code> 退出。左侧工作区本身也可长按拖动排序。</p>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：固定保存与导出工具、重排常驻工具栏</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/demos/toolbar.gif" alt="操作动图：动图：固定保存与导出工具、重排常驻工具栏" loading="lazy" decoding="async">
+</details>
+
+<h2 id="设置界面">设置界面</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/settings-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：从左侧换设置页。在底部保存或取消当前修改。"><img src="../assets/docs/settings-annotated.webp" alt="设置页左侧为偏好分类，右侧显示界面主题与显示设置" title="从左侧换设置页。在底部保存或取消当前修改。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>从左侧换设置页。在底部保存或取消当前修改。</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外观</td>
+<td>选择界面主题、跟随系统与明暗模式、密度、强调色和减少动态效果；设置检查器分组、概览文件名和原生窗口材质。</td>
+</tr>
+<tr>
+<td>预览与画布</td>
+<td>默认设备与背景、画布锁定、气泡预览、网格与安全区、十字光标、吸附。</td>
+</tr>
+<tr>
+<td>文件</td>
+<td>最近记录和平台可用的文件或工作目录选项。</td>
+</tr>
+<tr>
+<td>源代码</td>
+<td>源码区字体、换行、行号、补全及编辑辅助。</td>
+</tr>
+<tr>
+<td>AI 模型</td>
+<td>配置模型服务和可用的生图服务。见<a href="ai.html">AI 设计与隐私</a>。</td>
+</tr>
+<tr>
+<td>ADB 预览</td>
+<td>支持的桌面客户端可测试设备连接。见<a href="exporting.html#%E5%88%86%E4%BA%AB%E5%92%8C-android-%E7%9C%9F%E6%9C%BA%E9%AA%8C%E8%AF%81">真机分享</a>。</td>
+</tr>
+<tr>
+<td>关于</td>
+<td>查看版本、更新和链接，支持的原生端可导出诊断日志。</td>
+</tr>
+</tbody>
+</table>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/settings-canvas.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：设置下一次打开皮肤时使用的画布选项。当前布局的临时预览在画布工具栏上切换。"><img src="../assets/docs/settings-canvas.webp" alt="设置中的预览与画布页面显示默认设备、背景和编辑辅助" title="设置下一次打开皮肤时使用的画布选项。当前布局的临时预览在画布工具栏上切换。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>设置下一次打开皮肤时使用的画布选项。当前布局的临时预览在画布工具栏上切换。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：选择界面主题并保存</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/demos/theme.gif" alt="操作动图：动图：选择界面主题并保存" loading="lazy" decoding="async">
+</details>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/settings-files.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：文件设置。原生端还可按平台保存解包源码。"><img src="../assets/docs/settings-files.webp" alt="设置的文件页面包含最近记录保留设置" title="文件设置。原生端还可按平台保存解包源码。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>文件设置。原生端还可按平台保存解包源码。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/settings-source.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：源代码设置。可开启或关闭输入辅助。"><img src="../assets/docs/settings-source.webp" alt="设置的源代码页面包含字号、分节定位、补全与释义" title="源代码设置。可开启或关闭输入辅助。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>源代码设置。可开启或关闭输入辅助。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/settings-about.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：关于页面用来确认当前运行的版本。"><img src="../assets/docs/settings-about.webp" alt="设置的关于页面显示键设版本及项目相关入口" title="关于页面用来确认当前运行的版本。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>关于页面用来确认当前运行的版本。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：切换文件、源代码与关于设置</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/settings-extra-demo.gif" alt="操作动图：动图：切换文件、源代码与关于设置" loading="lazy" decoding="async">
+</details>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="source.html" class="previous"><small>上一篇</small><strong>源文件与代码编辑 <span aria-hidden="true">←</span></strong></a><a href="ai.html"><small>下一篇</small><strong>AI 设计与隐私 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#面板复制">面板复制</a></li>
+<li><a href="#布局转换">布局转换</a></li>
+<li><a href="#替换键盘样式">替换键盘样式</a></li>
+<li><a href="#ios-26-透明背景适配">iOS 26 透明背景适配</a></li>
+<li><a href="#固定与整理常用工具">固定与整理常用工具</a></li>
+<li><a href="#设置界面">设置界面</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

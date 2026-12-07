@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>保存与导出 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html" aria-current="page">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>保存与导出</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html" aria-current="page">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>保存与导出</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#保存为原格式">保存为原格式</a></li>
+<li><a href="#转换成其他格式">转换成其他格式</a></li>
+<li><a href="#导出与导入-psd-设计稿">导出与导入 PSD 设计稿</a></li>
+<li><a href="#找到导出的文件">找到导出的文件</a></li>
+<li><a href="#分享和-android-真机验证">分享和 Android 真机验证</a></li>
+<li><a href="#降级提示与操作日志">降级提示与操作日志</a></li></ul></details>
+      <article class="docs-prose">
+<h1>保存与导出</h1>
+<p>如果还要继续编辑，先另存一份原格式。只有在目标输入法或设备需要时，再进行格式转换。</p>
+<p>配置案例：<a href="examples.html#%E5%AF%BC%E5%87%BA%E4%B8%8E%E9%AA%8C%E8%AF%81">将 BDS 转为百度新版 Android</a>。</p>
+<h2 id="保存为原格式">保存为原格式</h2>
+<p>点击左侧「分享」，也可按 <code>Mod + S</code> 打开「分享与导出」。在格式区保留当前皮肤的格式，再点「保存」或「另存为」。修改别人分享的皮肤时，建议另存并使用不同文件名，保留一份未修改的原包。</p>
+<h2 id="转换成其他格式">转换成其他格式</h2>
+<ol>
+<li>在「分享与导出」里选择目标格式和平台，确认文件扩展名符合目标输入法要求。</li>
+<li>若有兼容性提示，先读完再决定是否继续。不同格式的布局、样式和动画能力不完全相同，导出后可能需要调整。</li>
+<li>下载完成后，到目标设备的输入法里导入检查。优先试九键、全键、按下状态，以及你的皮肤实际支持的深色或横屏布局。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/export-current-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：分享与导出 · 选择目标格式后，检查转换信息，再点击「另存为」"><img src="../assets/docs/export-current-annotated.webp" alt="分享与导出面板：格式区选中当前百度 Android BDS，底部提供另存为按钮" title="分享与导出 · 选择目标格式后，检查转换信息，再点击「另存为」" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>分享与导出 · 选择目标格式后，检查转换信息，再点击「另存为」</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/export-warning.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：转换提醒列出可能影响结果的项目，选择确认后才继续。"><img src="../assets/docs/export-warning.webp" alt="转换到百度新版 Android 时出现兼容性提示" title="转换提醒列出可能影响结果的项目，选择确认后才继续。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>转换提醒列出可能影响结果的项目，选择确认后才继续。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：选择百度新版 Android、阅读降级提示并下载</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/export-current-demo.gif" alt="操作动图：动图：选择百度新版 Android、阅读降级提示并下载" loading="lazy" decoding="async">
+</details>
+
+<h2 id="导出与导入-psd-设计稿">导出与导入 PSD 设计稿</h2>
+<p>打开「分享与导出」，在「分享与导出方式」找到「PSD 设计稿」。它把皮肤已有的拼音九键、拼音 26 键、数字键盘和符号面板按外观／方向组织在一个 PSD 内，保留原始像素，不导出气泡。</p>
+<p>要在键设里继续编辑，从「文件 → 打开皮肤」选择带键设元数据的整份设计稿 PSD；导入生成的是<strong>未保存的 BDS</strong>，不是原格式覆盖或直接可用的输入法皮肤。先检查布局、明暗和横竖屏，再另存。若改稿后提示缺少元数据，用原导出的设计稿验证，不要把任意 PSD 或<a href="layers.html#%E5%AF%BC%E5%87%BA-%E6%9B%BF%E6%8D%A2%E5%92%8C%E7%B2%98%E8%B4%B4%E7%B4%A0%E6%9D%90">单层素材 PSD</a>当成皮肤导入。</p>
+<h2 id="找到导出的文件">找到导出的文件</h2>
+<p>在网页版中，先查看浏览器的下载列表；如果浏览器弹出保存位置对话框，以你选中的目录为准。如果目标输入法拒绝导入，先核对格式和平台，再检查导出时是否提示了不兼容项目。排查时请保留原包。</p>
+<h2 id="分享和-android-真机验证">分享和 Android 真机验证</h2>
+<ul>
+<li><strong>系统分享</strong>会按当前选择的格式生成皮肤，再打开系统分享面板。浏览器拒绝分享时，可选择下载。</li>
+<li>**网页版：**通过浏览器下载；如果系统和浏览器支持分享，可从对应入口发到文件应用或其他受信任的应用。</li>
+<li>**原生端：**保存到可选目录；有系统分享入口时也可直接分享文件。务必确认输出扩展名和目标输入法支持的格式。</li>
+<li>**ADB 分享：**仅 macOS 和 Windows 原生客户端提供。对于自己管理且已经正常连接的 Android 设备，可在「设置 → ADB」用内置的连接测试，再在「分享与导出」选择分享至 Android。推送完成不代表安装成功，仍以手机端的导入结果为准。网页版和移动客户端不会显示此入口。</li>
+</ul>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>查看桌面客户端的 ADB 分享窗口（演示结果为模拟）</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/demos/adb.gif" alt="操作动图：查看桌面客户端的 ADB 分享窗口（演示结果为模拟）" loading="lazy" decoding="async">
+</details>
+
+<h2 id="降级提示与操作日志">降级提示与操作日志</h2>
+<p>转换提醒列出不能直接映射的样式、布局、动效或平台字段。先核对，再决定继续还是回到原格式。过程中留意进度与状态提示。保存或另存成功后可能自动回到编辑器。显示操作结果时，可展开「操作日志」查看处理到了哪一步。报告问题前先去掉输出路径里包含的个人信息。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/export-log.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：展开「操作日志」查看本次处理过程。"><img src="../assets/docs/export-log.webp" alt="文件操作的日志面板列出本次导出步骤" title="展开「操作日志」查看本次处理过程。" width="750" height="596" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>展开「操作日志」查看本次处理过程。</figcaption>
+</figure>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="formats.html" class="previous"><small>上一篇</small><strong>皮肤格式与兼容性 <span aria-hidden="true">←</span></strong></a><a href="examples.html"><small>下一篇</small><strong>配置案例 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#保存为原格式">保存为原格式</a></li>
+<li><a href="#转换成其他格式">转换成其他格式</a></li>
+<li><a href="#导出与导入-psd-设计稿">导出与导入 PSD 设计稿</a></li>
+<li><a href="#找到导出的文件">找到导出的文件</a></li>
+<li><a href="#分享和-android-真机验证">分享和 Android 真机验证</a></li>
+<li><a href="#降级提示与操作日志">降级提示与操作日志</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

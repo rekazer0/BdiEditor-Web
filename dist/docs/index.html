@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>认识 KeySkin · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./" aria-current="page">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>认识 KeySkin</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./" aria-current="page">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>概览</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#先学会切图层">先学会切图层</a></li>
+<li><a href="#从哪里开始">从哪里开始</a></li>
+<li><a href="#完整手册导航">完整手册导航</a></li>
+<li><a href="#支持的皮肤格式">支持的皮肤格式</a></li></ul></details>
+      <article class="docs-prose">
+<h1>认识 KeySkin</h1>
+<p>键设 KeySkin 用来编辑百度、搜狗和手心输入法皮肤。你可以从内置模板开始，在画布选中按键或单独编辑一层素材，用交互预览试按，最后保存到设备。本手册对应 <strong>KeySkin 2.6.115</strong> 的本地开发构建。界面会依据皮肤格式、系统和屏幕宽度提供对应入口。</p>
+<h2 id="先学会切图层">先学会切图层</h2>
+<p>在「概览」从画布工具栏中央的下拉框选一个布局，切到「编辑模式」。桌面点一下画布空白处，按 <code>Tab</code> 去下一层，按 <code>Shift + Tab</code> 回上一层。手机在画布<strong>左滑去下一层，右滑回上一层</strong>。两端都能循环，当前层名称在画布上方。</p>
+<p><a href="layers.html">跟做图层编辑，查看桌面键盘和手机横滑动图</a></p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-workspace-zones.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：看图认入口：左侧选工作区，上方选布局，中间选对象，右侧改属性。"><img src="../assets/docs/desk-workspace-zones.webp" alt="桌面编辑器分区，导航在左侧，布局在画布上方选择，属性检查器在右侧" title="看图认入口：左侧选工作区，上方选布局，中间选对象，右侧改属性。" width="1280" height="800" decoding="async" fetchpriority="high"><span aria-hidden="true">↗</span></a>
+  <figcaption>看图认入口：左侧选工作区，上方选布局，中间选对象，右侧改属性。</figcaption>
+</figure>
+
+<p><a href="workspace.html#%E6%8C%89%E7%BC%96%E5%8F%B7%E8%AE%A4%E8%AF%86%E7%BC%96%E8%BE%91%E7%95%8C%E9%9D%A2">查看八个界面区域与左侧九个入口的用途</a></p>
+<h2 id="从哪里开始">从哪里开始</h2>
+<ul>
+<li><strong>想配置一整套皮肤</strong>。跟着<a href="modules.html">按模块配置一套皮肤</a>，按图找到各模块的入口、字段和素材，逐项验证。</li>
+<li><strong>第一次做皮肤</strong>。跟着<a href="getting-started.html">快速上手</a>选模板，移动或调整一个按键，试按后另存。</li>
+<li><strong>想更换键帽、字样或按下图</strong>。打开<a href="layers.html">图层预览与编辑</a>，先确认槽位和状态，再选中、移动或替换。</li>
+<li><strong>用手机编辑</strong>。查看<a href="mobile.html">移动端操作</a>，从交互预览切到编辑，再用分屏与画布选项。</li>
+<li><strong>照着例子改</strong>。从<a href="examples.html">配置案例</a>选一个功能，按模板、改动步骤和验收方法练习。</li>
+</ul>
+<h2 id="完整手册导航">完整手册导航</h2>
+<table>
+<thead>
+<tr>
+<th>想了解什么</th>
+<th>阅读章节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文件、布局、画布和检查器</td>
+<td><a href="workspace.html">界面总览</a> · <a href="preview.html">画布与交互预览</a></td>
+</tr>
+<tr>
+<td>图层选取、按键和素材</td>
+<td><a href="layers.html">图层预览与编辑</a> · <a href="editing.html">布局与按键</a> · <a href="resources.html">图片、样式与音效</a></td>
+</tr>
+<tr>
+<td>动画、源文件和 AI</td>
+<td><a href="animation.html">动效、粒子与绑定</a> · <a href="source.html">源文件与代码</a> · <a href="ai.html">AI 设计与隐私</a></td>
+</tr>
+<tr>
+<td>批量转换、设置和发布</td>
+<td><a href="tools.html">批量工具与设置</a> · <a href="formats.html">皮肤格式与兼容性</a> · <a href="exporting.html">保存与导出</a></td>
+</tr>
+<tr>
+<td>用手机编辑或查操作</td>
+<td><a href="mobile.html">移动端操作</a> · <a href="shortcuts.html">快捷键与手势</a> · <a href="faq.html">常见问题</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="支持的皮肤格式">支持的皮肤格式</h2>
+<p>支持百度 <code>.bdi</code> / <code>.bds</code> / <code>.bda</code>、搜狗移动端 <code>.ssf</code> / <code>.mssf</code> 和手心 <code>.sxi</code>。要调整几何、动画、图层或导出之前，可先查<a href="formats.html">各格式的支持范围</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="getting-started.html"><small>下一篇</small><strong>快速上手 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#先学会切图层">先学会切图层</a></li>
+<li><a href="#从哪里开始">从哪里开始</a></li>
+<li><a href="#完整手册导航">完整手册导航</a></li>
+<li><a href="#支持的皮肤格式">支持的皮肤格式</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

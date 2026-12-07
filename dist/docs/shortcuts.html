@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>快捷键与手势 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html" aria-current="page">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>快捷键与手势</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html" aria-current="page">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>快捷键与手势</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#文件-历史与查找">文件、历史与查找</a></li>
+<li><a href="#画布-选取和布局">画布、选取和布局</a></li>
+<li><a href="#图层选择与素材编辑">图层选择与素材编辑</a></li>
+<li><a href="#资源-切片和源文件">资源、切片和源文件</a></li>
+<li><a href="#源码编辑和查找">源码编辑和查找</a></li>
+<li><a href="#导航-菜单和固定工具栏">导航、菜单和固定工具栏</a></li></ul></details>
+      <article class="docs-prose">
+<h1>快捷键与手势</h1>
+<p>先聚焦对应区域再按键。同一个组合在源码区、画布、资源列表或工具栏里可能有不同作用。<code>Mod</code> 指 macOS 的 <code>⌘ Command</code> 或 Windows / Linux 的 <code>Ctrl</code>；<code>Alt</code> 在 Mac 上是 <code>⌥ Option</code>。明确写成 <code>Ctrl</code> 的组合在 Mac 上也按 <code>Control</code>。</p>
+<p>本文以 KeySkin <code>2.6.115</code> 本地开发构建为准。浏览器、系统与输入法可能先截获某些组合。</p>
+<h2 id="文件-历史与查找">文件、历史与查找</h2>
+<table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用与使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Mod + O</code></td>
+<td>文件页的「打开皮肤」有此提示，但浏览器可能接管，部分构建不会触发键设的选文件流程。此时点「打开皮肤」。</td>
+</tr>
+<tr>
+<td><code>Mod + S</code></td>
+<td>打开「分享与导出」，在面板里选择保存或另存为。</td>
+</tr>
+<tr>
+<td><code>Mod + Shift + S</code></td>
+<td>同样打开「分享与导出」。</td>
+</tr>
+<tr>
+<td><code>Mod + Z</code> / <code>Mod + Shift + Z</code></td>
+<td>撤销 / 重做皮肤修改。切片工具的草稿和 AI 输入框不应当作皮肤历史使用。</td>
+</tr>
+<tr>
+<td><code>Mod + F</code></td>
+<td>源码区可见时查找当前文件；属性检查器可见时筛选属性。</td>
+</tr>
+<tr>
+<td><code>Esc</code></td>
+<td>关闭菜单、筛选、查找、提示或弹窗；在无弹窗且非输入状态的编辑画布可清除按键选中。退出设置时可能提示处理未保存更改。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="画布-选取和布局">画布、选取和布局</h2>
+<table>
+<thead>
+<tr>
+<th>按键或手势</th>
+<th>作用与使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Mod + 单击</code></td>
+<td>在编辑画布逐个增减选中项；资源和源文件列表也可用于多选。</td>
+</tr>
+<tr>
+<td><code>Shift + 单击</code></td>
+<td>从已选锚点连续选取一段；适用按键、资源或源文件列表取决于当前区域。</td>
+</tr>
+<tr>
+<td><code>←</code> <code>↑</code> <code>↓</code> <code>→</code></td>
+<td>在支持几何编辑的布局移动选中键 1 个坐标单位，不在输入框内用。<code>Shift</code> 同按时移动 10 个单位。</td>
+</tr>
+<tr>
+<td><code>Delete</code></td>
+<td>删除支持删除的已选按键；不支持几何编辑的布局不会因此删键。部分构建也支持 <code>Backspace</code>。</td>
+</tr>
+<tr>
+<td><code>Mod + 方向键</code></td>
+<td>非文本编辑时切换可用布局；全局预览打开时直接用方向键移动选择。</td>
+</tr>
+<tr>
+<td><code>Space</code></td>
+<td>在全局预览进入当前布局；默认画布在允许平移时，按住空格再拖动，松开结束。</td>
+</tr>
+<tr>
+<td>滚轮 / 双指缩放</td>
+<td>解锁画布后缩放；双指移动可平移。触屏编辑用多选开关，不需要按修饰键。</td>
+</tr>
+<tr>
+<td><code>Mod + C</code> / <code>X</code> / <code>V</code> / <code>D</code></td>
+<td><strong>在整体视图中</strong>，用于支持按键剪贴板的构建：复制、剪切、粘贴或复制一份按键。实际图层中的剪贴板见下表。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="图层选择与素材编辑">图层选择与素材编辑</h2>
+<p>以下仅适用于提供对应入口的版本。先确认焦点落在画布、图层选择器或平铺／3D 的图层上，再按键。操作细节见<a href="layers.html">图层预览与编辑</a>。</p>
+<table>
+<thead>
+<tr>
+<th>按键或手势</th>
+<th>作用与使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Tab</code> / <code>Shift + Tab</code></td>
+<td>编辑模式下聚焦具体布局的画布，<code>Tab</code> 去下一层，<code>Shift + Tab</code> 回上一层。顺序为整体 → 键盘背景 → 按键背景 → 各前景，再回到整体。</td>
+</tr>
+<tr>
+<td>单指向左／向右横滑</td>
+<td>手机编辑画布中，左滑去下一层，右滑回上一层，首尾循环。</td>
+</tr>
+<tr>
+<td><code>方向键</code> / <code>Enter</code> / <code>Esc</code></td>
+<td>图层选择器中移动选择 / 确认 / 关闭而不应用。</td>
+</tr>
+<tr>
+<td><code>Mod + 单击</code> / <code>Shift + 单击</code></td>
+<td>平铺或 3D 中逐个加减选 / 连续选择，限同一图层、同一组件。触屏可长按后点按加减选。</td>
+</tr>
+<tr>
+<td><code>Mod + A</code></td>
+<td>编辑态下，全选当前按键图层可见样式；选「整体」时全选可编辑按键。</td>
+</tr>
+<tr>
+<td>默认画布 <code>Mod + 拖动</code>，3D 画布 <code>⌘</code> 或 <code>Alt/Option + 拖动</code></td>
+<td>移动可编辑的单选素材；拖角时按 <code>Shift</code> 可等比例缩放。</td>
+</tr>
+<tr>
+<td><code>方向键</code> / <code>Shift + 方向键</code></td>
+<td>微调可移动的已选图层素材 1 / 10 像素；3D 空白画布中的方向键用于旋转。</td>
+</tr>
+<tr>
+<td><code>Home</code> / 双击空白处</td>
+<td>3D 视角复位。3D 中按住 <code>Space</code> 拖动可平移。</td>
+</tr>
+<tr>
+<td><code>Mod + C</code> / <code>Mod + X</code> / <code>Mod + V</code></td>
+<td>实际图层中复制 / 剪切 / 粘贴支持的素材；可跨前景槽位，也可粘贴外部图片。</td>
+</tr>
+<tr>
+<td><code>Shift + F10</code> / 右键</td>
+<td>在平铺／3D 图层菜单导出 PNG、PSD 或替换素材；在缩略图选择器菜单导出 PNG 或删除支持的图层。</td>
+</tr>
+<tr>
+<td><code>Delete</code> / <code>Backspace</code></td>
+<td>支持删键的格式中删除选区里的<strong>整个按键</strong>，不用于清除单层图片。替换错层或误删后用 <code>Mod + Z</code> 撤销。</td>
+</tr>
+</tbody>
+</table>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>桌面动图：按 Tab 和 Shift + Tab 切层</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-tab-demo.gif" alt="操作动图：桌面动图：按 Tab 和 Shift + Tab 切层" loading="lazy" decoding="async">
+</details>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>手机动图：画布左右滑动切层</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-swipe-demo.gif" alt="操作动图：手机动图：画布左右滑动切层" loading="lazy" decoding="async">
+</details>
+
+<h2 id="资源-切片和源文件">资源、切片和源文件</h2>
+<table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用与使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Mod + A</code></td>
+<td>聚焦资源网格时全选资源；支持切片编辑时全选当前图集切片；文本区则是其自身的全选。</td>
+</tr>
+<tr>
+<td><code>Mod + Space</code> / <code>Shift + Space</code></td>
+<td>聚焦资源卡时切换该卡选中状态 / 连续多选。源文件树也可用带修饰键的 <code>Space</code> / <code>Enter</code> 进行选取。</td>
+</tr>
+<tr>
+<td><code>Mod + C</code> / <code>Mod + V</code></td>
+<td>在支持的切片编辑工具中复制当前单个切片 / 粘贴为新切片；提交并检查引用后再保存皮肤。</td>
+</tr>
+<tr>
+<td><code>方向键</code> / <code>Shift + 方向键</code></td>
+<td>切片编辑中微调单个切片 1 / 10 个单位；不是移动整张图片。</td>
+</tr>
+<tr>
+<td><code>Delete</code> / <code>Mod + D</code></td>
+<td>在带删除与复制工具条的列表中删除 / 复制选中项；对应按钮不可用时组合键也不可用。<code>Delete</code> 也用于可编辑切片。</td>
+</tr>
+<tr>
+<td><code>F2</code></td>
+<td>聚焦支持重命名的资源或源文件行，打开重命名。</td>
+</tr>
+<tr>
+<td><code>Shift + F10</code> / 菜单键</td>
+<td>在源文件行或最近文件卡打开上下文菜单，等同右键。</td>
+</tr>
+<tr>
+<td><code>↑</code> / <code>↓</code>，<code>Home</code> / <code>End</code></td>
+<td>在列表或文件树移动到前一项 / 后一项、首项 / 末项。资源网格也支持左右和按列、行移动。</td>
+</tr>
+<tr>
+<td><code>←</code> / <code>→</code></td>
+<td>在源文件树收起目录／返回上级，或展开目录／移向其第一个子项。</td>
+</tr>
+<tr>
+<td><code>Enter</code> / <code>Space</code></td>
+<td>在对应列表打开或选中焦点项；在选择器内 <code>Enter</code> 可应用，视当前组件而定。</td>
+</tr>
+<tr>
+<td><code>Mod + 单击</code> 样式引用</td>
+<td>在支持的版本中跳到被引用的样式或动画；图片卡可能直接进入换图或切片工具，按当前卡片的提示操作。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="源码编辑和查找">源码编辑和查找</h2>
+<p>以下操作要求焦点在源码输入区或对应查找框，不影响画布。</p>
+<table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Mod + F</code> / <code>Esc</code></td>
+<td>打开 / 关闭源码查找。</td>
+</tr>
+<tr>
+<td><code>Enter</code> / <code>Shift + Enter</code></td>
+<td>在查找框找下一处 / 上一处。</td>
+</tr>
+<tr>
+<td><code>Enter</code> / <code>Mod + Enter</code></td>
+<td>在替换框替换当前匹配 / 全部匹配。</td>
+</tr>
+<tr>
+<td><code>Ctrl + Space</code>，<code>↑</code> / <code>↓</code>，<code>Enter</code> / <code>Tab</code>，<code>Esc</code></td>
+<td>启用补全时打开建议、切换、接受、取消。</td>
+</tr>
+<tr>
+<td><code>Tab</code> / <code>Shift + Tab</code>；<code>Mod + ]</code> / <code>Mod + [</code></td>
+<td>增加 / 减少缩进。<code>Mod + Alt + \</code> 按语法重新缩进选中行。</td>
+</tr>
+<tr>
+<td><code>方向键</code>，<code>Page Up</code> / <code>Page Down</code>，<code>Home</code> / <code>End</code></td>
+<td>按字符、按行或按页移动，或跳到行首、行尾；加 <code>Shift</code> 扩展选区。<code>Mod + Home</code> / <code>Mod + End</code> 跳文首 / 文末。</td>
+</tr>
+<tr>
+<td>Windows <code>Ctrl + ←</code> / <code>→</code>；Mac <code>Option + ←</code> / <code>→</code></td>
+<td>按词移动；加 <code>Shift</code> 同时选取。Mac 用 <code>⌘ + ←</code> / <code>→</code> 到行首 / 行尾，<code>⌘ + ↑</code> / <code>↓</code> 到文首 / 文末，<code>Ctrl + ↑</code> / <code>↓</code> 按页移动。</td>
+</tr>
+<tr>
+<td>Windows <code>Alt + ←</code> / <code>→</code>；Mac <code>Ctrl + ←</code> / <code>→</code></td>
+<td>按语法单元移动；加 <code>Shift</code> 扩展选区。</td>
+</tr>
+<tr>
+<td><code>Mod + A</code>，<code>Mod + C</code> / <code>X</code> / <code>V</code></td>
+<td>全选、复制、剪切、粘贴源码文本。</td>
+</tr>
+<tr>
+<td><code>Enter</code> / <code>Shift + Enter</code>；<code>Mod + Enter</code></td>
+<td>编辑区换行并保留自动缩进；后者插入空白行。</td>
+</tr>
+<tr>
+<td><code>Alt + ↑</code> / <code>↓</code>；<code>Shift + Alt + ↑</code> / <code>↓</code></td>
+<td>上下移动行；后者上下复制行。</td>
+</tr>
+<tr>
+<td><code>Mod + Alt + ↑</code> / <code>↓</code>；<code>Esc</code></td>
+<td>在上方 / 下方添加光标；<code>Esc</code> 简化多光标或选区。</td>
+</tr>
+<tr>
+<td><code>Backspace</code> / <code>Delete</code></td>
+<td>向后 / 向前删除字符；Windows 加 <code>Ctrl</code>、Mac 加 <code>Option</code> 按词删除，Mac 加 <code>⌘</code> 可删除到行边界。</td>
+</tr>
+<tr>
+<td><code>Mod + Shift + K</code>；<code>Mod + Shift + \</code></td>
+<td>删除当前行；跳到匹配括号。</td>
+</tr>
+<tr>
+<td><code>Mod + I</code>；Windows <code>Alt + L</code> / Mac <code>Ctrl + L</code></td>
+<td>选中父语法单元；选中整行。</td>
+</tr>
+<tr>
+<td><code>Mod + /</code>；Windows <code>Alt + A</code> / Mac <code>Ctrl + A</code></td>
+<td>切换行注释 / 块注释，前提是当前语言支持相应注释。</td>
+</tr>
+<tr>
+<td>Windows <code>Ctrl + M</code> / Mac <code>Shift + Option + M</code></td>
+<td>切换 Tab 焦点模式。也可先按 <code>Esc</code>，再迅速按 <code>Tab</code> 移出源码编辑区。</td>
+</tr>
+</tbody>
+</table>
+<p>macOS 的源码编辑区还兼容 <code>Ctrl + B/F/P/N</code>（左、右、上、下）、<code>Ctrl + A/E</code>（行首、行尾）、<code>Ctrl + D/H</code>（向前／向后删字）、<code>Ctrl + K</code>（删到行尾）、<code>Ctrl + Option + H</code>（向后删一组）、<code>Ctrl + O</code>（拆分行）、<code>Ctrl + T</code>（交换字符）、<code>Ctrl + V</code>（向下翻页）。单独按 <code>Control</code> 不等于按 <code>Command</code>。</p>
+<h2 id="导航-菜单和固定工具栏">导航、菜单和固定工具栏</h2>
+<table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用与使用条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Tab</code> / <code>Shift + Tab</code></td>
+<td>依焦点顺序前进 / 后退；原生按钮通常可用 <code>Enter</code> 或 <code>Space</code> 激活。</td>
+</tr>
+<tr>
+<td><code>方向键</code>，<code>Home</code> / <code>End</code></td>
+<td>在工作区侧栏、选项卡、菜单或选择列表移焦点；某些选项卡会随移动自动选中。</td>
+</tr>
+<tr>
+<td><code>Alt + ↑</code> / <code>↓</code></td>
+<td>聚焦桌面工作区按钮后上移 / 下移顺序。</td>
+</tr>
+<tr>
+<td><code>Alt + Enter</code></td>
+<td>聚焦可固定工具后固定到工具栏；聚焦可应用的动画卡片时，对预选对象打开动画应用步骤。</td>
+</tr>
+<tr>
+<td><code>Alt + ←</code> / <code>→</code></td>
+<td>聚焦已固定的工具后左移 / 右移。</td>
+</tr>
+<tr>
+<td><code>F2</code>，<code>Delete</code>，<code>Esc</code></td>
+<td>已固定工具聚焦时进入编辑；编辑时移除该项；退出工具栏编辑或取消拖动。</td>
+</tr>
+<tr>
+<td><code>↑</code> / <code>↓</code>，<code>Home</code> / <code>End</code></td>
+<td>聚焦手机属性分隔线时调整面板大小；首尾键直接移到范围两端。动画工作区的时间轴区域分隔线也支持键盘调整。</td>
+</tr>
+<tr>
+<td><code>↑</code> / <code>↓</code>、<code>Shift + ↑</code> / <code>↓</code></td>
+<td>聚焦数字字段时调整值；支持的字段按住 <code>Shift</code> 可按 10 倍步长调整。混合值字段可用 <code>+</code> / <code>−</code> 对各项增减。</td>
+</tr>
+<tr>
+<td><code>方向键</code>、<code>Shift + 方向键</code>、<code>Esc</code></td>
+<td>聚焦支持的几何或动画参数手柄后微调、加大步长，或取消尚未提交的操作。</td>
+</tr>
+</tbody>
+</table>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>看实际操作：固定与重排工具栏</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/demos/toolbar.gif" alt="操作动图：看实际操作：固定与重排工具栏" loading="lazy" decoding="async">
+</details>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="examples.html" class="previous"><small>上一篇</small><strong>配置案例 <span aria-hidden="true">←</span></strong></a><a href="faq.html"><small>下一篇</small><strong>常见问题 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#文件-历史与查找">文件、历史与查找</a></li>
+<li><a href="#画布-选取和布局">画布、选取和布局</a></li>
+<li><a href="#图层选择与素材编辑">图层选择与素材编辑</a></li>
+<li><a href="#资源-切片和源文件">资源、切片和源文件</a></li>
+<li><a href="#源码编辑和查找">源码编辑和查找</a></li>
+<li><a href="#导航-菜单和固定工具栏">导航、菜单和固定工具栏</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

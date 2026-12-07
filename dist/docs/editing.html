@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>编辑布局与按键 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html" aria-current="page">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>编辑布局与按键</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html" aria-current="page">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>编辑布局与按键</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#找到要改的布局">找到要改的布局</a></li>
+<li><a href="#在检查器里修改按键">在检查器里修改按键</a></li>
+<li><a href="#查看源码和图片资源">查看源码和图片资源</a></li>
+<li><a href="#位置-批量对齐和间距">位置、批量对齐和间距</a></li>
+<li><a href="#按键文字-手势和状态">按键文字、手势和状态</a></li>
+<li><a href="#候选栏-气泡和整体键盘">候选栏、气泡和整体键盘</a></li></ul></details>
+      <article class="docs-prose">
+<h1>编辑布局与按键</h1>
+<p>先选对布局，再改它上面的按键。以百度 BDS 模板为例，你可以直接在画布和检查器之间来回操作，不必先理解皮肤包的目录结构。</p>
+<p>配置案例：<a href="examples.html#%E9%94%AE%E4%BD%8D%E4%B8%8E%E5%B0%BA%E5%AF%B8">移动九键的 JKL 键</a>。</p>
+<h2 id="找到要改的布局">找到要改的布局</h2>
+<p>九键、全键、数字和符号通常是不同布局。桌面从画布工具栏中央的下拉框选布局，手机从左上角项目侧栏选布局，先确认中间画布显示的是你要改的那一页。如果皮肤提供明暗两套外观，修改后记得分别检查。</p>
+<h2 id="在检查器里修改按键">在检查器里修改按键</h2>
+<ol>
+<li>切到「编辑模式」，点按键，确认画布上出现选中边框。</li>
+<li>在检查器修改该按键支持的属性，例如位置、尺寸或样式。建议先只改一项，方便看出前后的区别。</li>
+<li>切回「交互预览」，检查按键有没有与相邻按键重叠，以及按下状态是否正常。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-key.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：编辑模式 · 选中 JKL，检查器会定位到这个按键"><img src="../assets/docs/desk-key.webp" alt="九键画布里的 JKL 键被选中，右侧检查器展示布局尺寸和样式" title="编辑模式 · 选中 JKL，检查器会定位到这个按键" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>编辑模式 · 选中 JKL，检查器会定位到这个按键</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>选中按键、调整尺寸，再撤销修改</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/start-demo.gif" alt="操作动图：选中按键、调整尺寸，再撤销修改" loading="lazy" decoding="async">
+</details>
+
+<blockquote>
+<p><strong>不同格式能改的内容不一样。</strong> 例如搜狗移动端皮肤通常以更换图片和样式为主，不能像百度皮肤那样自由调整按键几何；手心的部分属性需要改源码。</p>
+</blockquote>
+<h2 id="查看源码和图片资源">查看源码和图片资源</h2>
+<ul>
+<li><strong>源代码：</strong> 选中按键后切到检查器的「源代码」，查看对应片段。百度 BDS 布局里的 <code>VIEW_RECT</code> 对应按键位置和尺寸；手心皮肤则使用 <code>skin.json</code>。第一次修改时，建议一次只动一个字段并回看画布。</li>
+<li><strong>资源：</strong> 打开「资源」工作区，用图片分类找到皮肤素材。已有图集可以打开切片编辑器查看每个区域，不必靠文件名猜测哪一块图用在按键上。</li>
+</ul>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/source-linked.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：源码联动 · 选中按键时，代码面板会突出显示对应配置"><img src="../assets/docs/source-linked.webp" alt="选中画布里的按键后，右侧源代码面板高亮该按键对应的配置片段" title="源码联动 · 选中按键时，代码面板会突出显示对应配置" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>源码联动 · 选中按键时，代码面板会突出显示对应配置</figcaption>
+</figure>
+
+<h2 id="位置-批量对齐和间距">位置、批量对齐和间距</h2>
+<p>在支持几何编辑的布局中，拖动选中按键，或在检查器中直接填 <code>X</code>、<code>Y</code>、<code>W</code>、<code>H</code>。要对齐一排键，先按 <code>Mod + 单击</code> 逐个添加或用 <code>Shift + 单击</code> 选连续范围，再用多选工具栏的对齐、等宽、等高、分布或间距。切回预览看是否重叠、越界。BDA 与搜狗等使用输入法预设几何的布局，不能照搬这一套改键位的方法。</p>
+<p>拖动整键时，启用吸附可对齐相邻键的平行边缘、中心线或等间距位置。看参考线后松手。多选还可相对键盘整体水平或垂直居中。</p>
+<p>桌面有支持的布局时，可以用画布多选后在「排列」分组统一处理。按 <code>Mod + C/X/V</code> 复制、剪切或粘贴整键前，确认顶部显示「整体」。选中按键按 <code>Delete</code> 会删除支持删除的键；删错用撤销。</p>
+<h2 id="按键文字-手势和状态">按键文字、手势和状态</h2>
+<ul>
+<li>**文字和图片：**主文字和副文字可以使用不同样式。改正常状态后，也要看按下和高亮是否仍可读；只改单个按键时注意不要误改共享样式。要单独移动或替换某个前景槽位，而不是调整整键，请看<a href="layers.html">图层预览与编辑</a>。</li>
+<li>**手势和动作：**在格式支持时，可配置点击、方向滑动和长按。手势分组按当前按键和格式显示可用动作。显示字样看文字或前景，实际输出看对应点击、长按和滑向的动作。改完到交互预览试按。</li>
+<li>**音效和动效：**检查单个键引用的音效和绑定。需要改共享配置时先看<a href="resources.html">资源</a>和<a href="animation.html">动画</a>。</li>
+</ul>
+<h2 id="候选栏-气泡和整体键盘">候选栏、气泡和整体键盘</h2>
+<p>桌面点键盘上方整行图标，再在右侧检查器切到候选栏、输入区、工具栏或工具按钮。手机从项目侧栏点「键盘组件」展开后选择。桌面气泡可从「源代码」打开对应 POP 文件。完整实例见<a href="modules.html">按模块配置一套皮肤</a>。检查器会换成组件对应的选项，例如候选文字、输入码、工具栏图标、背景、内边距、气泡以及当前键盘的整体高度。因皮肤格式与布局而异，看不到的字段不一定能由该格式设置。分别切换皮肤外观与方向复查。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/ssf-inspector.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：搜狗的候选栏检查器是组件属性的示例。字段会随格式和选中的组件改变。"><img src="../assets/docs/ssf-inspector.webp" alt="候选栏被选中，检查器显示候选相关字段" title="搜狗的候选栏检查器是组件属性的示例。字段会随格式和选中的组件改变。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>搜狗的候选栏检查器是组件属性的示例。字段会随格式和选中的组件改变。</figcaption>
+</figure>
+
+<p>手心皮肤的按键属性与 JSON 配置示例见<a href="formats.html#%E6%89%8B%E5%BF%83%E8%BE%93%E5%85%A5%E6%B3%95">手心输入法</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="preview.html" class="previous"><small>上一篇</small><strong>画布与交互预览 <span aria-hidden="true">←</span></strong></a><a href="resources.html"><small>下一篇</small><strong>图片、样式与音效 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#找到要改的布局">找到要改的布局</a></li>
+<li><a href="#在检查器里修改按键">在检查器里修改按键</a></li>
+<li><a href="#查看源码和图片资源">查看源码和图片资源</a></li>
+<li><a href="#位置-批量对齐和间距">位置、批量对齐和间距</a></li>
+<li><a href="#按键文字-手势和状态">按键文字、手势和状态</a></li>
+<li><a href="#候选栏-气泡和整体键盘">候选栏、气泡和整体键盘</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

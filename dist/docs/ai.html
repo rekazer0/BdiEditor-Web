@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>AI 设计与隐私 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html" aria-current="page">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>AI 设计与隐私</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html" aria-current="page">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>AI 设计与隐私</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#配置与开始">配置与开始</a></li>
+<li><a href="#会话-素材和输出检查">会话、素材和输出检查</a></li>
+<li><a href="#哪些内容会离开设备">哪些内容会离开设备</a></li></ul></details>
+      <article class="docs-prose">
+<h1>AI 设计与隐私</h1>
+<p>在提供此功能的版本中，「AI 设计」可以按描述建议或修改皮肤配置。不同平台的模型、图像生成和对话能力可能不同；没有入口时可使用检查器和源代码完成同样的基础编辑。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/ai-workspace-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：AI 设计 · 先确认编辑范围，再在对话区说明想改什么"><img src="../assets/docs/ai-workspace-annotated.webp" alt="AI 设计工作区，右侧是模型配置入口和任务示例" title="AI 设计 · 先确认编辑范围，再在对话区说明想改什么" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>AI 设计 · 先确认编辑范围，再在对话区说明想改什么</figcaption>
+</figure>
+
+<h2 id="配置与开始">配置与开始</h2>
+<ol>
+<li>打开「设置 → 模型」，选择当前版本支持的服务，按界面填写配置并验证连接。只使用信任的服务；不要把密钥粘进对话，也不要发到反馈区。</li>
+<li>回到「AI 设计」，选择模型和操作范围。先用当前布局或选中的一个键试做小调整，例如「加深普通状态的文字颜色，不修改布局」。</li>
+<li>通过画布、源码和操作结果核对实际修改。需要时撤销，确认效果再保存。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/ai-settings.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：先配模型再开始对话。截图使用空配置。"><img src="../assets/docs/ai-settings.webp" alt="AI 模型设置页显示模型和独立的生图配置入口" title="先配模型再开始对话。截图使用空配置。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>先配模型再开始对话。截图使用空配置。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：打开 AI 设计，再进入模型配置</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/ai-current-demo.gif" alt="操作动图：动图：打开 AI 设计，再进入模型配置" loading="lazy" decoding="async">
+</details>
+
+<h2 id="会话-素材和输出检查">会话、素材和输出检查</h2>
+<p>可用的版本可以管理会话、添加参考文本或图片、切换范围和设计选项；启用图像生成时使用单独配置的生图服务。检查生成素材的透明边缘、尺寸和授权情况，并在按下状态以及目标输入法中测试。生成或修改成功后，核对当前会话的结果、实际变化及撤销记录。</p>
+<h2 id="哪些内容会离开设备">哪些内容会离开设备</h2>
+<p>普通皮肤编辑在本地处理。主动使用 AI 时，授权范围内的配置、画布预览和你附加的内容可能发往所配置的模型服务；生成图片也可能把描述或参考图交给对应服务。请不要附加私人皮肤、个人资料或账号凭据，除非你了解并接受其服务条款和数据处理方式。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="tools.html" class="previous"><small>上一篇</small><strong>批量工具与偏好设置 <span aria-hidden="true">←</span></strong></a><a href="formats.html"><small>下一篇</small><strong>皮肤格式与兼容性 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#配置与开始">配置与开始</a></li>
+<li><a href="#会话-素材和输出检查">会话、素材和输出检查</a></li>
+<li><a href="#哪些内容会离开设备">哪些内容会离开设备</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

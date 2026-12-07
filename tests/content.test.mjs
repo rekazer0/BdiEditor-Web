@@ -48,3 +48,38 @@ for (const path of local) assert.ok(existsSync(new URL(path, dist)), `引用的�
 for (const [, id] of html.matchAll(/href="#([\w-]+)"/g)) assert.match(html, new RegExp(`id="${id}"`), `锚点 #${id} 没有目标`);
 
 console.log(`KeySkin site content test passed (${demos.length} demos, ${local.length} local assets)`);
+
+// 使用文档通过官网入口访问，目录、章节链接与教程素材必须随静态站点发布。
+assert.match(html, /href="docs\/">使用文档<\/a>/);
+const docs = new URL('docs/', dist);
+const chapterSource = new URL('../content/docs/', dist);
+const chapters = readdirSync(chapterSource).filter(file => file.endsWith('.md')).map(file => file.slice(0, -3));
+const docsHome = readFileSync(new URL('index.html', docs), 'utf8');
+for (const chapter of chapters) {
+  const url = new URL(`${chapter}.html`, docs);
+  const page = readFileSync(url, 'utf8');
+  const source = readFileSync(new URL(`${chapter}.md`, chapterSource), 'utf8');
+  assert.ok(page.includes(`<h1>${source.match(/^# (.+)/)[1]}</h1>`), `${chapter} 标题未同步`);
+  assert.match(page, /aria-current="page"/);
+  if (chapter !== 'index') assert.ok(docsHome.includes(`href="${chapter}.html"`), `首页文档导航缺少 ${chapter}`);
+  for (const [, ref] of page.matchAll(/(?:src|href)="([^"\s]+)"/g)) {
+    const target = new URL(ref, url);
+    if (target.protocol !== 'file:') continue;
+    if (target.pathname.endsWith('/')) target.pathname += 'index.html';
+    const anchor = decodeURIComponent(target.hash.slice(1));
+    target.hash = '';
+    assert.ok(existsSync(target), `文档链接不存在：${chapter} → ${ref}`);
+    if (anchor) assert.ok(readFileSync(target, 'utf8').includes(`id="${anchor}"`), `文档锚点不存在：${chapter} → ${ref}`);
+  }
+  if (source.includes('![')) assert.match(page, /<figure class="docs-shot[^"]*">[^]*?<img[^>]+alt="[^"\n]+"/);
+  if (source.includes('.gif)')) assert.match(page, /<details class="docs-gif">[^]*?<img[^>]+src="[^"\n]+\.gif"/);
+}
+const examples = readFileSync(new URL('examples.html', docs), 'utf8');
+for (const heading of ['键位与尺寸', '按键手势与输出', '图片、切片与按下样式', '图层素材与设计稿', '候选栏与文字颜色', '动画与音效', '横竖屏与触摸区域', '导出与验证']) {
+  assert.ok(examples.includes(`>${heading}</h2>`), `配置案例缺少分类：${heading}`);
+}
+for (const [language, field] of [['ini', 'VIEW_RECT='], ['ini', 'HL_IMG=bt,4'], ['ini', 'BACK_STYLE=287'], ['ini', 'FG_RECT='], ['ini', 'DURATION='], ['json', '&quot;hit_rect&quot;']]) {
+  assert.ok([...examples.matchAll(new RegExp(`<pre><code class="language-${language}">([\\s\\S]*?)</code></pre>`, 'g'))].some(([, snippet]) => snippet.includes(field)), `配置案例缺少代码：${field}`);
+}
+
+console.log(`KeySkin docs test passed (${chapters.length} chapters)`);

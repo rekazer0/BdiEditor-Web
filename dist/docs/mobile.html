@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>移动端操作 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html" aria-current="page">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>移动端操作</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html" aria-current="page">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>移动端操作</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#首页-新建与试用">首页、新建与试用</a></li>
+<li><a href="#底栏-项目侧栏和更多菜单">底栏、项目侧栏和更多菜单</a></li>
+<li><a href="#在画布左右滑动切换图层">在画布左右滑动切换图层</a></li>
+<li><a href="#调整分屏-画布和属性">调整分屏、画布和属性</a></li>
+<li><a href="#手机资源与设置">手机资源与设置</a></li>
+<li><a href="#横屏-返回和分享">横屏、返回和分享</a></li></ul></details>
+      <article class="docs-prose">
+<h1>移动端操作</h1>
+<p>打开手机端的键设，先从首页打开皮肤，再试按或进入编辑。竖屏把画布和属性分上下两区，横屏会按可用空间重新排布。这里以网页的手机界面为例。</p>
+<h2 id="首页-新建与试用">首页、新建与试用</h2>
+<p>首页可「新建皮肤」、打开已有文件，或返回正在编辑的皮肤。点「新建皮肤」后从模板列表选一张卡片。首页有记录时，可从本机工作区的最近文件继续。刚打开皮肤时会进入「交互预览」，可试按键盘。要修改皮肤，点底部蓝色的「开始编辑」。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-home.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：手机首页。打开文件或新建模板后就能试用和编辑。"><img src="../assets/docs/mobile-home.webp" alt="手机首页提供新建皮肤和打开皮肤按钮，底部是工作区导航" title="手机首页。打开文件或新建模板后就能试用和编辑。" width="390" height="844" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>手机首页。打开文件或新建模板后就能试用和编辑。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-templates.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：在新建页点选内置模板，无需先准备皮肤文件。"><img src="../assets/docs/mobile-templates.webp" alt="手机新建皮肤页显示内置模板网格" title="在新建页点选内置模板，无需先准备皮肤文件。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>在新建页点选内置模板，无需先准备皮肤文件。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-trial.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：交互预览用于试按皮肤。点「开始编辑」进入画布与属性区。"><img src="../assets/docs/mobile-trial.webp" alt="手机交互预览底部有蓝色的开始编辑按钮" title="交互预览用于试按皮肤。点「开始编辑」进入画布与属性区。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>交互预览用于试按皮肤。点「开始编辑」进入画布与属性区。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从交互预览进入编辑，再打开项目侧栏</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/mobile-start-demo.gif" alt="操作动图：动图：从交互预览进入编辑，再打开项目侧栏" loading="lazy" decoding="async">
+</details>
+
+<h2 id="底栏-项目侧栏和更多菜单">底栏、项目侧栏和更多菜单</h2>
+<table>
+<thead>
+<tr>
+<th>位置</th>
+<th>可以做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>底栏「首页」与「编辑」</td>
+<td>回首页浏览模板、最近文件，或返回当前皮肤的画布。</td>
+</tr>
+<tr>
+<td>底栏「资源」与「设置」</td>
+<td>查样式、图片、字体、音效，或打开编辑器偏好设置。有 AI 能力的环境还可能出现「AI 设计」。</td>
+</tr>
+<tr>
+<td>顶部左侧的项目侧栏</td>
+<td>查看当前项目、切换布局和布局方向。点「键盘组件」展开后，可选候选栏与工具栏、按键气泡或长按气泡。</td>
+</tr>
+<tr>
+<td>顶部的撤销／重做</td>
+<td>回退或重做皮肤修改。有未保存修改时，先确认是否要导出。</td>
+</tr>
+<tr>
+<td>右上角「更多」</td>
+<td>找到分享与导出、源代码、工作模式、画布选项、恢复到 100%、适配画布、工具、设置、关于、辅助线与安全区及皮肤明暗。</td>
+</tr>
+</tbody>
+</table>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-project.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：项目侧栏中选择拼音、数字、符号等布局。"><img src="../assets/docs/mobile-project.webp" alt="手机项目侧栏显示皮肤卡片以及可选择的布局" title="项目侧栏中选择拼音、数字、符号等布局。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>项目侧栏中选择拼音、数字、符号等布局。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-more-current.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：更多菜单汇集当前皮肤和画布的操作。"><img src="../assets/docs/mobile-more-current.webp" alt="手机更多菜单列出工作模式、画布和导出入口" title="更多菜单汇集当前皮肤和画布的操作。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>更多菜单汇集当前皮肤和画布的操作。</figcaption>
+</figure>
+
+<h2 id="在画布左右滑动切换图层">在画布左右滑动切换图层</h2>
+<p>在<strong>编辑模式</strong>把一根手指放在画布上的键盘或空白处。<strong>左滑到下一层，右滑到上一层</strong>。从「整体」左滑到「键盘背景」，再左滑到「按键背景」。从「整体」右滑可直接到最后一个前景。松手后看画布顶端的「图层」名称，确认后再点选素材。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-mobile-swipe-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：从画布起滑。左滑下一层，右滑上一层，松手后看顶部层名。"><img src="../assets/docs/layers-mobile-swipe-annotated.webp" alt="手机画布标出横滑范围及左右动作，上方显示当前图层" title="从画布起滑。左滑下一层，右滑上一层，松手后看顶部层名。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>从画布起滑。左滑下一层，右滑上一层，松手后看顶部层名。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-mobile-picker.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：也可点顶部「图层」按钮，展开缩略图直接切换。"><img src="../assets/docs/layers-mobile-picker.webp" alt="手机图层选择器底部弹出缩略图列表，可直接点选目标层" title="也可点顶部「图层」按钮，展开缩略图直接切换。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>也可点顶部「图层」按钮，展开缩略图直接切换。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：手机单指左右横滑切层</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-swipe-demo.gif" alt="操作动图：动图：手机单指左右横滑切层" loading="lazy" decoding="async">
+</details>
+
+<p>横滑起点在画布，属性区域继续用于滚动和调整参数。交互预览保留皮肤的按键手势。平铺和 3D 模式的操作、选区和替换方法见<a href="layers.html#%E6%89%8B%E6%9C%BA%E5%9C%A8%E7%94%BB%E5%B8%83%E5%B7%A6%E5%8F%B3%E6%BB%91%E5%8A%A8">图层预览与编辑</a>。</p>
+<h2 id="调整分屏-画布和属性">调整分屏、画布和属性</h2>
+<p>在画布点按键，下方会显示对应属性。拖动中间分隔线在「探出」「半开」「全开」之间调整，点分隔线也能展开。属性面板支持按分组查找字段。选中按键后点属性标题旁的代码按钮，在关联源码中可用「返回属性」切回。要浏览完整文件，从「更多 → 源代码」进入文件树。支持多选的画布可长按某项进入多选，再点其他项。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-canvas.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：拖动下方分隔线，可以把属性面板从探出状态拉高。"><img src="../assets/docs/mobile-canvas.webp" alt="手机编辑界面上方是画布，下方是折叠的属性面板" title="拖动下方分隔线，可以把属性面板从探出状态拉高。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>拖动下方分隔线，可以把属性面板从探出状态拉高。</figcaption>
+</figure>
+
+<p>点画布工具栏上的「画布选项」，选择设备与画布背景、默认／全局／图层／3D 预览、方向、明暗、辅助线与安全区和单指拖动平移。平铺／3D 预览还提供「按下状态」。画布可用双指缩放和平移。画面超出屏幕时，用「适配画布」回到可见范围。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-canvas-options.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：画布选项集中放置预览相关设置。"><img src="../assets/docs/mobile-canvas-options.webp" alt="手机画布选项面板包含预览模式、设备背景、方向和外观" title="画布选项集中放置预览相关设置。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>画布选项集中放置预览相关设置。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-properties-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：① 项目侧栏，② 图层，③ 分屏拖柄，④ 关联源码，⑤ 位置与尺寸，⑥ 属性分组。图中选中的是 JKL。"><img src="../assets/docs/mobile-properties-annotated.webp" alt="手机展开属性面板后，画布键盘和所选按键的字段同屏可见" title="① 项目侧栏，② 图层，③ 分屏拖柄，④ 关联源码，⑤ 位置与尺寸，⑥ 属性分组。图中选中的是 JKL。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>① 项目侧栏，② 图层，③ 分屏拖柄，④ 关联源码，⑤ 位置与尺寸，⑥ 属性分组。图中选中的是 JKL。</figcaption>
+</figure>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-source.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：源码位于画布下方。用返回按钮切回属性。"><img src="../assets/docs/mobile-source.webp" alt="手机源代码界面保留画布，底部显示所选布局的配置" title="源码位于画布下方。用返回按钮切回属性。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>源码位于画布下方。用返回按钮切回属性。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：展开移动端属性面板，查看源代码，再返回属性</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/mobile-dock-demo.gif" alt="操作动图：动图：展开移动端属性面板，查看源代码，再返回属性" loading="lazy" decoding="async">
+</details>
+
+<h2 id="手机资源与设置">手机资源与设置</h2>
+<p>点底栏「资源」进入素材库。顶部切换浅色／深色并搜索，分类按钮区分样式、图片、字体和音效，数字表示当前数量。点右侧筛选按钮或排序下拉缩小范围，再点卡片查看资源。图片可进入全屏切片编辑，核对边界后点保存。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-resources.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：图中小米模板的浅色资源有 689 个样式和 37 张图片，字体与音效均为 0。"><img src="../assets/docs/mobile-resources.webp" alt="手机资源页的外观选择、搜索、分类数量、排序和两列样式预览" title="图中小米模板的浅色资源有 689 个样式和 37 张图片，字体与音效均为 0。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>图中小米模板的浅色资源有 689 个样式和 37 张图片，字体与音效均为 0。</figcaption>
+</figure>
+
+<p>点底栏「设置」，按外观、编辑、数据和关于分组修改。点可展开的行进入详情，完成后点右上角「保存」，点「取消」放弃本次设置草稿。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-settings.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：设置保存与取消位于右上角，关于键设中可核对当前版本。"><img src="../assets/docs/mobile-settings.webp" alt="手机设置页可调整外观、强调色、辅助线、默认设备与界面密度" title="设置保存与取消位于右上角，关于键设中可核对当前版本。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>设置保存与取消位于右上角，关于键设中可核对当前版本。</figcaption>
+</figure>
+
+<h2 id="横屏-返回和分享">横屏、返回和分享</h2>
+<p>横屏时先找顶部画布工具和「更多」。Android 客户端的系统返回会先关闭弹窗或退出当前工作区，再返回首页。移动端网页可从「更多 → 分享与导出」保存或分享皮肤。有系统分享入口时，可将文件保存到系统文件应用或发送给其他应用。</p>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/mobile-export.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：分享与导出。先核对格式，再选择下载或系统分享。"><img src="../assets/docs/mobile-export.webp" alt="手机分享与导出页列出当前皮肤、导出格式和保存操作" title="分享与导出。先核对格式，再选择下载或系统分享。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>分享与导出。先核对格式，再选择下载或系统分享。</figcaption>
+</figure>
+
+<p><a href="exporting.html#%E5%88%86%E4%BA%AB%E5%92%8C-android-%E7%9C%9F%E6%9C%BA%E9%AA%8C%E8%AF%81">查看各平台的保存和分享方式</a></p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="layers.html" class="previous"><small>上一篇</small><strong>图层预览与编辑 <span aria-hidden="true">←</span></strong></a><a href="preview.html"><small>下一篇</small><strong>画布与交互预览 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#首页-新建与试用">首页、新建与试用</a></li>
+<li><a href="#底栏-项目侧栏和更多菜单">底栏、项目侧栏和更多菜单</a></li>
+<li><a href="#在画布左右滑动切换图层">在画布左右滑动切换图层</a></li>
+<li><a href="#调整分屏-画布和属性">调整分屏、画布和属性</a></li>
+<li><a href="#手机资源与设置">手机资源与设置</a></li>
+<li><a href="#横屏-返回和分享">横屏、返回和分享</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

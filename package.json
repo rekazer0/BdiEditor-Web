@@ -1,5 +1,5 @@
 {
-  "name": "keyskin-site",
+  "name": "keyskin-web",
   "version": "1.0.0",
   "private": false,
   "description": "Official website of KeySkin, a visual skin editor for Baidu, Sogou and Palm input methods.",
@@ -7,6 +7,10 @@
   "scripts": {
     "test": "node tests/content.test.mjs",
     "serve": "python3 -m http.server 4173 --directory dist",
-    "record": "node scripts/record-demos.mjs"
+    "record": "node scripts/record-demos.mjs",
+    "build:docs": "node scripts/build-docs.mjs"
+  },
+  "devDependencies": {
+    "markdown-it": "^15.0.3"
   }
 }

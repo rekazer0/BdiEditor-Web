@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>图片、样式与音效 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html" aria-current="page">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>图片、样式与音效</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html" aria-current="page">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>图片、样式与音效</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#图片与图集切片">图片与图集切片</a></li>
+<li><a href="#颜色-文字与共享样式">颜色、文字与共享样式</a></li>
+<li><a href="#字体-声音和其他资源">字体、声音和其他资源</a></li></ul></details>
+      <article class="docs-prose">
+<h1>图片、样式与音效</h1>
+<p>打开左侧「资源」，从目录或分类选中一项，再在详情中预览和修改。优先确认当前编辑的是共享资源，还是只想替换某个按键的引用。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-styles-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：资源工作区 · 按样式和状态检查图片引用"><img src="../assets/docs/resource-styles-annotated.webp" alt="资源工作区，显示正常和按下等状态的样式卡片" title="资源工作区 · 按样式和状态检查图片引用" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>资源工作区 · 按样式和状态检查图片引用</figcaption>
+</figure>
+
+<p><strong>跟做案例：</strong><a href="examples.html#%E7%BB%99%E5%88%A0%E9%99%A4%E9%94%AE%E5%8D%95%E7%8B%AC%E6%8D%A2%E4%B8%80%E5%BC%A0%E6%8C%89%E4%B8%8B%E5%9B%BE">给删除键单独换一张按下图</a>。从内置模板开始，按步骤找到图集切片、配置专用样式，再试按验证。</p>
+<p>在「全部样式」按分类查看样式，在「全部资源」下展开图片、字体或音效。可用搜索框筛选，点资源卡看详情，双击可编辑的图片卡进入图片工具。样式和资源列表可切换浅色／深色。</p>
+<h2 id="图片与图集切片">图片与图集切片</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-files.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：图片页按目录和卡片展示源素材。选中图集后可以打开切片工具。"><img src="../assets/docs/resource-files.webp" alt="资源工作区切到图片分类，中央为图集卡片，右侧为选中图集的详情" title="图片页按目录和卡片展示源素材。选中图集后可以打开切片工具。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>图片页按目录和卡片展示源素材。选中图集后可以打开切片工具。</figcaption>
+</figure>
+
+<ol>
+<li>选择「图片」，打开要处理的独立图片或图集。</li>
+<li>替换图片前检查尺寸、透明边缘和被哪些部件引用。替换共享图时，所有指向它的对象都可能变化。</li>
+<li>用「编辑切片」查看或调整切片边界。针对支持九宫格的图片，检查拉伸区与保留区，在不同键宽下测试圆角和边线。</li>
+<li>用切片工具栏的自动切片可按透明间隔识别素材，再核对切片编号和拉伸边距。切片窗口有独立的撤销／重做，点「保存」应用本次修改。手机会进入全屏切片工作区。</li>
+<li>保存后回画布分别检查普通、按下和可用的高亮状态。删除前先确认没有需要保留的引用。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-atlas-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：切片编辑器 · 在图集上定位切片，再调边界和拉伸参数"><img src="../assets/docs/resource-atlas-annotated.webp" alt="切片编辑器的图集画布与右侧切片参数" title="切片编辑器 · 在图集上定位切片，再调边界和拉伸参数" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>切片编辑器 · 在图集上定位切片，再调边界和拉伸参数</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从样式切换到图片，双击图集进入切片编辑器</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/resources-demo.gif" alt="操作动图：动图：从样式切换到图片，双击图集进入切片编辑器" loading="lazy" decoding="async">
+</details>
+
+<h2 id="颜色-文字与共享样式">颜色、文字与共享样式</h2>
+<p>在资源中可查看背景、前景或文本样式；在某个按键的检查器里可以沿引用打开选择器或详情。要统一修改一组键，就编辑共享样式；只改一个键时，优先选择「单独设置」或「另存为新样式」等当前格式提供的入口。检查普通/按下颜色、透明度、字号、字体、对齐和图片状态，避免只改一半。</p>
+<h2 id="字体-声音和其他资源">字体、声音和其他资源</h2>
+<ul>
+<li>**字体：**通过选择器查看当前皮肤可用的字体，观察主文字、副文字和候选栏效果。字体不可用时先检查包内资源与对应引用。</li>
+<li>**音效：**打开可用的音效条目试听，在检查器更换默认或单键引用。试听成功不代表目标输入法必然播放，仍需真机复核。</li>
+<li>**其他资源：**候选栏、符号列、气泡、预览图和动态背景可能出现在概览、资源或源文件中；可编辑项由格式和当前皮肤决定。</li>
+</ul>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/resource-audio.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：皮肤包有音效时，可从资源选择并试听。"><img src="../assets/docs/resource-audio.webp" alt="音效资源界面显示可试听的声音卡片和相关参数" title="皮肤包有音效时，可从资源选择并试听。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>皮肤包有音效时，可从资源选择并试听。</figcaption>
+</figure>
+
+<p>可用的复制、删除、全选、重命名和切片微调组合见<a href="shortcuts.html#%E8%B5%84%E6%BA%90-%E5%88%87%E7%89%87%E5%92%8C%E6%BA%90%E6%96%87%E4%BB%B6">快捷键与手势</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="editing.html" class="previous"><small>上一篇</small><strong>编辑布局与按键 <span aria-hidden="true">←</span></strong></a><a href="animation.html"><small>下一篇</small><strong>动效、粒子与绑定 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#图片与图集切片">图片与图集切片</a></li>
+<li><a href="#颜色-文字与共享样式">颜色、文字与共享样式</a></li>
+<li><a href="#字体-声音和其他资源">字体、声音和其他资源</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

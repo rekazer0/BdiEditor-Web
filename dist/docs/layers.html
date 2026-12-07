@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>图层预览与编辑 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html" aria-current="page">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>图层预览与编辑</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html" aria-current="page">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>图层预览与编辑</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#桌面用-tab-和-shift-tab-切层">桌面用 Tab 和 Shift + Tab 切层</a></li>
+<li><a href="#手机在画布左右滑动">手机在画布左右滑动</a></li>
+<li><a href="#用图层选择器直接跳转">用图层选择器直接跳转</a></li>
+<li><a href="#平铺和-3d-预览">平铺和 3D 预览</a></li>
+<li><a href="#选中并调整素材">选中并调整素材</a></li>
+<li><a href="#分别编辑正常与按下状态">分别编辑正常与按下状态</a></li>
+<li><a href="#导出-替换和粘贴素材">导出、替换和粘贴素材</a></li></ul></details>
+      <article class="docs-prose">
+<h1>图层预览与编辑</h1>
+<p>改键帽、换图标或检查按下效果时，先确认当前布局和图层。切换图层只改变画布上正在查看或选中的内容。要改变按键的位置、尺寸或触控范围，请选「整体」再编辑按键。</p>
+<h2 id="桌面用-tab-和-shift-tab-切层">桌面用 Tab 和 Shift + Tab 切层</h2>
+<ol>
+<li>点左侧「概览」，再从画布工具栏中央的布局下拉选择小米统一圆角模板的「拼音 9 键」。切到「编辑模式」。</li>
+<li>点击画布空白处，让焦点离开属性输入框、源码区和菜单。看画布顶部「图层」后面的名称。</li>
+<li>按 <code>Tab</code> 前进一层，按 <code>Shift + Tab</code> 后退一层。顺序是 <strong>整体 → 键盘背景 → 按键背景 → 按键前景 1 → 按键前景 2 → … → 整体</strong>。从「整体」按 <code>Shift + Tab</code> 会跳到最后一个前景。</li>
+<li>用 <code>Tab</code> 逐层找到要改的图标，再点击某个素材单独选中。切到前景时，编辑器会先尝试选中这一槽位的可见素材。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-foreground.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：桌面切层后看画布顶部的名称。前景层高亮的是当前槽位的内容。"><img src="../assets/docs/layers-foreground.webp" alt="默认画布顶部显示当前前景层，其他图层淡化" title="桌面切层后看画布顶部的名称。前景层高亮的是当前槽位的内容。" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>桌面切层后看画布顶部的名称。前景层高亮的是当前槽位的内容。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>桌面动图：用 Tab 逐层前进并回到整体，再用 Shift + Tab 倒序切层</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-tab-demo.gif" alt="操作动图：桌面动图：用 Tab 逐层前进并回到整体，再用 Shift + Tab 倒序切层" loading="lazy" decoding="async">
+</details>
+
+<p>快捷键也可用于编辑模式的平铺或 3D 图层画布。在交互预览中，Tab 会移动控件焦点。焦点在输入框、源码、图层标签或调整手柄上时，先点回画布。切在「交互预览」或「全局预览」时，先回到具体布局的编辑画布。</p>
+<h2 id="手机在画布左右滑动">手机在画布左右滑动</h2>
+<ol>
+<li>在手机打开皮肤后，点「开始编辑」。需要更换布局时，从左上角打开项目侧栏。</li>
+<li>将手指放在画布上的键盘或空白处，单指<strong>向左横滑</strong>切到下一层，<strong>向右横滑</strong>切到上一层。每滑一次，松手后切一层，首尾循环。观察顶部「图层」名称确认结果。</li>
+<li>找到目标层后，点一下素材或按键做选择。短点和明确的横滑分别用于选择和切层。双指则用来缩放、平移画布。</li>
+<li>若横滑无反应，先确认进入了「编辑模式」，再从画布上横滑一段距离。手指从按钮、分隔线或底部属性区起滑时，操作留在对应控件。交互预览保留皮肤自己的按键滑动动作。</li>
+</ol>
+<figure class="docs-shot docs-shot-portrait">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-mobile-swipe-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：手机竖屏切到「键盘背景」后，顶部显示当前图层。"><img src="../assets/docs/layers-mobile-swipe-annotated.webp" alt="手机编辑画布上方显示键盘背景为当前层，下方为属性区" title="手机竖屏切到「键盘背景」后，顶部显示当前图层。" width="390" height="844" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>手机竖屏切到「键盘背景」后，顶部显示当前图层。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>手机动图：单指左滑前进、右滑后退，从整体反向跳到最后一个前景</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-swipe-demo.gif" alt="操作动图：手机动图：单指左滑前进、右滑后退，从整体反向跳到最后一个前景" loading="lazy" decoding="async">
+</details>
+
+<p>默认、平铺和 3D 图层画布均可横滑。3D 预览中，明确的横滑用于切层，从空白处上下或斜向拖动可转动视角。手机的属性面板、更多菜单和画布选项见<a href="mobile.html">移动端操作</a>。</p>
+<h2 id="用图层选择器直接跳转">用图层选择器直接跳转</h2>
+<p>点画布顶部的「图层」按钮打开缩略图，点任一张卡片立即切换。桌面也可用左右方向键选卡，按 <code>Enter</code> 切换，按 <code>Esc</code> 关闭。手机可在弹出的缩略图列表内横向滚动，找到后点选。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-picker-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：图层选择器按实际槽位显示缩略图。右端出现加号时可以新建前景槽位。"><img src="../assets/docs/layers-picker-annotated.webp" alt="图层选择器展示整体、两个背景与多个前景缩略图" title="图层选择器按实际槽位显示缩略图。右端出现加号时可以新建前景槽位。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>图层选择器按实际槽位显示缩略图。右端出现加号时可以新建前景槽位。</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th>图层</th>
+<th>画布上可以找到的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整体</td>
+<td>键盘和候选栏的合成外观。编辑模式下可选中整个按键或组件。</td>
+</tr>
+<tr>
+<td>键盘背景</td>
+<td>键盘底图。选择器的预览还可能合入候选栏背景。</td>
+</tr>
+<tr>
+<td>按键背景</td>
+<td>各个按键的底图，如圆角键帽、底色和按下背景。</td>
+</tr>
+<tr>
+<td>按键前景 1、2…</td>
+<td>数量由皮肤决定。主字、角标、图标或装饰分布在不同槽位。</td>
+</tr>
+</tbody>
+</table>
+<p>在支持的格式里，默认画布的选择器右端有「新建图层」。点加号后会选中一个空的前景槽位，可以在其中放素材。在缩略图上右键或按 <code>Shift + F10</code> 可找「导出为 PNG…」和可用的「删除图层…」。删除图层要确认，会移除当前布局中这一层的样式引用。要撤回修改，用 <code>Mod + Z</code>。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-menu.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：缩略图菜单针对整层。删除选中的按键则是另一项操作。"><img src="../assets/docs/layers-menu.webp" alt="按键背景缩略图的右键菜单，列出导出 PNG 和删除图层" title="缩略图菜单针对整层。删除选中的按键则是另一项操作。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>缩略图菜单针对整层。删除选中的按键则是另一项操作。</figcaption>
+</figure>
+
+<h2 id="平铺和-3d-预览">平铺和 3D 预览</h2>
+<p>桌面在画布下角的「预览模式」菜单选「图层预览」或「3D 图层预览」。手机进入「画布选项」后选择。小眼睛／图层标签控制预览显隐。回到「默认预览」可看正常合成效果。</p>
+<ul>
+<li><strong>平铺</strong>把各层放在独立的平面上，适合找空层、辨认素材和导出整层。可在画布上平移。</li>
+<li><strong>3D</strong>将各层拉开距离。拖动空白处或用方向键旋转，<code>Ctrl + 左右拖动</code> 或 <code>[</code>、<code>]</code> 可顺逆时针旋转。<code>Home</code> 或双击空白处恢复默认视角，按住空格拖动可平移。若投影里的按键重叠，可在同一点反复点击轮选。</li>
+<li><strong>默认</strong>显示合成画布，也可聚焦某层。要看所有布局，从同一菜单选「全局预览」。</li>
+</ul>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-flat.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：平铺图层适合找出哪个前景槽位放了主字、角标或图片。"><img src="../assets/docs/layers-flat.webp" alt="平铺预览将各个图层分别铺开" title="平铺图层适合找出哪个前景槽位放了主字、角标或图片。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>平铺图层适合找出哪个前景槽位放了主字、角标或图片。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-3d.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：3D 图层适合确认前景、按键背景和键盘底图的叠放关系。"><img src="../assets/docs/layers-3d.webp" alt="3D 预览将按键前景、按键背景和键盘背景沿厚度方向展开" title="3D 图层适合确认前景、按键背景和键盘底图的叠放关系。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>3D 图层适合确认前景、按键背景和键盘底图的叠放关系。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：打开平铺、查看按下状态、切换到 3D 并复位视角</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-views-demo.gif" alt="操作动图：动图：打开平铺、查看按下状态、切换到 3D 并复位视角" loading="lazy" decoding="async">
+</details>
+
+<h2 id="选中并调整素材">选中并调整素材</h2>
+<p>点一个素材缩小到单选。桌面可用 <code>Mod + 单击</code> 增减选区，用 <code>Shift + 单击</code> 连选同层、同组件的素材（平铺和 3D）。支持多选的触屏画布可长按进入多选后继续点选。画布上按 <code>Mod + A</code>，在按键背景或前景里选中当前层的可见样式，在「整体」里选中可编辑的整键。<code>Mod</code> 在 macOS 是 <code>⌘ Command</code>，在 Windows / Linux 是 <code>Ctrl</code>。</p>
+<table>
+<thead>
+<tr>
+<th>要做什么</th>
+<th>怎么操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>移动单个素材</td>
+<td>默认画布按住 <code>Mod</code> 拖动。3D 画布用 <code>⌘ + 拖动</code> 或 <code>Alt/Option + 拖动</code>。也可用方向键微调 1 个坐标单位，配合 <code>Shift</code> 每次 10 个单位。</td>
+</tr>
+<tr>
+<td>调整显示尺寸</td>
+<td>拖动支持的素材外框手柄。拖角时按 <code>Shift</code> 保持比例。</td>
+</tr>
+<tr>
+<td>调整九宫格</td>
+<td>支持的百度图片前景会出现内部虚线。拖动虚线调整拉伸边距，外框与源图尺寸维持原值。</td>
+</tr>
+<tr>
+<td>退出素材选择</td>
+<td>按 <code>Esc</code> 回到上一级对象。想调整整个按键时，切回「整体」。</td>
+</tr>
+<tr>
+<td>撤回修改</td>
+<td>用工具栏「撤销」或 <code>Mod + Z</code>。支持删键时 <code>Delete</code> 可能删掉整个键，清空一层要走图层缩略图菜单。</td>
+</tr>
+</tbody>
+</table>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-edit.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：在前景层点一个目标，选区作用在素材上。"><img src="../assets/docs/layers-edit.webp" alt="画布中只有一个前景素材被选中，显示可编辑区域" title="在前景层点一个目标，选区作用在素材上。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>在前景层点一个目标，选区作用在素材上。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：前景切层后从全选缩小到单选，微移并撤销</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-edit-demo.gif" alt="操作动图：动图：前景切层后从全选缩小到单选，微移并撤销" loading="lazy" decoding="async">
+</details>
+
+<p>开启画布吸附后，拖动图层素材时按可见边界对齐面板或所属按键。参考线出现时松手即可对齐。BDI／BDS 支持跨键移动前景及其关联动画，目标键会分配可用槽位。移动完成后切到「整体」试按目标键，并在前景层核对图案及动画引用。固定文字前景可用支持的缩放手柄调整，再用还原操作恢复大小。</p>
+<p>平铺主要用来查看、选择和替换整层。在支持跨键摆放的模板中，前景可拖到相邻键位或空隙，触控区仍跟随原按键。原格式的裁切规则可能让超出按键的部分不可见。</p>
+<h2 id="分别编辑正常与按下状态">分别编辑正常与按下状态</h2>
+<ul>
+<li><strong>从画布改</strong>。在平铺或 3D 预览用「按下状态」按钮切换。保留该状态再替换素材，替换应用到当前状态。离开这两种预览会恢复显示正常态。</li>
+<li><strong>从检查器改</strong>。点面板空白处，在属性分组里打开「图层样式」。选「整体」时列出各层，选单层时可集中查看该层。点击某层的「正常」或「按下」缩略图，可放大、替换或下载 PNG。键盘背景通常共用，只有一个入口。</li>
+</ul>
+<p>如果按下样式还没配置，预览可能沿用正常素材。换图后往返切换两态，再到交互预览实际试按。候选栏前景、气泡、动画及音效可到<a href="preview.html#%E6%A8%A1%E6%8B%9F%E8%BE%93%E5%85%A5-%E5%80%99%E9%80%89%E6%A0%8F%E5%92%8C%E6%B0%94%E6%B3%A1">交互预览</a>或<a href="animation.html">动画工作区</a>检查。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-states-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：图层样式中可分别打开正常和按下的素材。"><img src="../assets/docs/layers-states-annotated.webp" alt="检查器在图层样式分组并排显示正常和按下缩略图" title="图层样式中可分别打开正常和按下的素材。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>图层样式中可分别打开正常和按下的素材。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-pressed.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：从「按下」缩略图打开时，替换写入按下状态。"><img src="../assets/docs/layers-pressed.webp" alt="按键背景按下素材弹窗，提供替换和下载操作" title="从「按下」缩略图打开时，替换写入按下状态。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>从「按下」缩略图打开时，替换写入按下状态。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：在图层样式检查器分别打开按键背景的正常态与按下态</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-states-demo.gif" alt="操作动图：动图：在图层样式检查器分别打开按键背景的正常态与按下态" loading="lazy" decoding="async">
+</details>
+
+<h2 id="导出-替换和粘贴素材">导出、替换和粘贴素材</h2>
+<ol>
+<li>在平铺或 3D 预览右键图层或用 <code>Shift + F10</code> 打开菜单，可导出原尺寸透明 PNG 或保留子图层的 PSD。检查器的「图层样式」及缩略图菜单也提供 PNG 导出。</li>
+<li>要更换<strong>整层</strong>，在平铺／3D 菜单用「替换素材…」，或把透明 PNG、带合成图的 8 位 RGB PSD 放到目标层。先导出一张原图，用相同尺寸和透明间隔制作替换图。松手前先看高亮落点。支持单键拖放的画布还会根据尺寸、透明间隔和命中位置判断是否只写入一个键。</li>
+<li>要更换<strong>某个前景槽位里的素材</strong>，先切到来源层选中素材，按 <code>Mod + C</code>，切到目标槽位、选目标键，按 <code>Mod + V</code>。<code>Mod + X</code> 可剪切兼容的素材。也可以从绘图软件复制图片后粘贴。单键图可套给选区，整张布局图会按键位切片。切前景后会尝试全选可见素材，打算只换一个键时，粘贴前再点一次目标键。</li>
+<li>返回「整体」检查其他层是否正常，再切「交互预览」试按。若送出整套布局设计稿，走<a href="exporting.html#%E5%AF%BC%E5%87%BA%E4%B8%8E%E5%AF%BC%E5%85%A5-psd-%E8%AE%BE%E8%AE%A1%E7%A8%BF">分享与导出的 PSD 入口</a>，方便之后重新导入。</li>
+</ol>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-flat-menu.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：平铺或 3D 的整层操作在图层标签的右键菜单中。"><img src="../assets/docs/layers-flat-menu.webp" alt="平铺图层右键菜单显示导出 PNG、PSD 与替换素材" title="平铺或 3D 的整层操作在图层标签的右键菜单中。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>平铺或 3D 的整层操作在图层标签的右键菜单中。</figcaption>
+</figure>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/layers-replace.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：替换后的按下态。黄色星形对准回车键位置。"><img src="../assets/docs/layers-replace.webp" alt="iQOO 圆角黑模板的前景 2 按下替换后显示黄色星形" title="替换后的按下态。黄色星形对准回车键位置。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>替换后的按下态。黄色星形对准回车键位置。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：给前景 2 的按下状态换图，再对照正常和按下</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/layers-pressed-demo.gif" alt="操作动图：动图：给前景 2 的按下状态换图，再对照正常和按下" loading="lazy" decoding="async">
+</details>
+
+<p>接着可练习<a href="examples.html#%E5%9B%BE%E5%B1%82%E7%B4%A0%E6%9D%90%E4%B8%8E%E8%AE%BE%E8%AE%A1%E7%A8%BF">图层素材与设计稿案例</a>，或查<a href="shortcuts.html#%E5%9B%BE%E5%B1%82%E9%80%89%E6%8B%A9%E4%B8%8E%E7%B4%A0%E6%9D%90%E7%BC%96%E8%BE%91">图层快捷键</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="modules.html" class="previous"><small>上一篇</small><strong>按模块配置一套皮肤 <span aria-hidden="true">←</span></strong></a><a href="mobile.html"><small>下一篇</small><strong>移动端操作 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#桌面用-tab-和-shift-tab-切层">桌面用 Tab 和 Shift + Tab 切层</a></li>
+<li><a href="#手机在画布左右滑动">手机在画布左右滑动</a></li>
+<li><a href="#用图层选择器直接跳转">用图层选择器直接跳转</a></li>
+<li><a href="#平铺和-3d-预览">平铺和 3D 预览</a></li>
+<li><a href="#选中并调整素材">选中并调整素材</a></li>
+<li><a href="#分别编辑正常与按下状态">分别编辑正常与按下状态</a></li>
+<li><a href="#导出-替换和粘贴素材">导出、替换和粘贴素材</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="键设 KeySkin 使用文档：覆盖各工作区、皮肤格式、移动端与快捷键，从模板上手到编辑和导出。">
+  <title>界面总览 · 键设 KeySkin 文档</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body class="docs">
+  <a class="docs-skip" href="#article">跳到正文</a>
+  <header class="docs-header">
+    <div class="docs-header-inner">
+      <a class="brand docs-brand" href="../" aria-label="键设 KeySkin 官网"><img src="../assets/app-icon.png" alt="" width="34" height="34"><span>键设 <b>KeySkin</b></span></a>
+      <a class="docs-header-label" href="./">文档</a>
+      <div class="docs-header-actions">
+        <a class="docs-home" href="examples.html">配置案例</a>
+        <a class="docs-home" href="shortcuts.html">快捷键</a>
+        <a class="docs-home" href="../">返回官网</a>
+        <a class="docs-open" href="https://keyskin.work/demo/">打开编辑器 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <div class="docs-layout">
+    <nav class="docs-sidebar" aria-label="文档章节">
+      <p class="docs-kicker"><span aria-hidden="true"></span>使用手册</p>
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html" aria-current="page">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div>
+    </nav>
+    <details class="docs-mobile-menu">
+      <summary>文档导航 <span>界面总览</span></summary>
+      <nav aria-label="文档章节">
+    <div class="docs-menu-group">
+      <p>开始使用</p>
+      <a href="./">认识 KeySkin</a>
+      <a href="getting-started.html">快速上手</a>
+      <a href="workspace.html" aria-current="page">界面总览</a>
+      <a href="modules.html">按模块配置一套皮肤</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>编辑工作流</p>
+      <a href="layers.html">图层预览与编辑</a>
+      <a href="mobile.html">移动端操作</a>
+      <a href="preview.html">画布与交互预览</a>
+      <a href="editing.html">编辑布局与按键</a>
+      <a href="resources.html">图片、样式与音效</a>
+      <a href="animation.html">动效、粒子与绑定</a>
+      <a href="source.html">源文件与代码编辑</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>进阶与发布</p>
+      <a href="tools.html">批量工具与偏好设置</a>
+      <a href="ai.html">AI 设计与隐私</a>
+      <a href="formats.html">皮肤格式与兼容性</a>
+      <a href="exporting.html">保存与导出</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>按功能查找</p>
+      <a href="examples.html">配置案例</a>
+    </div>
+    <div class="docs-menu-group">
+      <p>参考</p>
+      <a href="shortcuts.html">快捷键与手势</a>
+      <a href="faq.html">常见问题</a>
+    </div></nav>
+    </details>
+    <main class="docs-main" id="article" tabindex="-1">
+      <div class="docs-breadcrumb"><a href="./">使用文档</a><span aria-hidden="true">/</span><span>界面总览</span></div>
+      <details class="docs-mobile-toc"><summary>在此页面</summary><ul><li><a href="#按编号认识编辑界面">按编号认识编辑界面</a></li>
+<li><a href="#左侧九个入口分别做什么">左侧九个入口分别做什么</a></li>
+<li><a href="#皮肤信息与布局列表">皮肤信息与布局列表</a></li>
+<li><a href="#中间画布与工具栏">中间画布与工具栏</a></li>
+<li><a href="#右侧检查器">右侧检查器</a></li>
+<li><a href="#状态-提示和弹窗">状态、提示和弹窗</a></li>
+<li><a href="#最近文件和未保存保护">最近文件和未保存保护</a></li></ul></details>
+      <article class="docs-prose">
+<h1>界面总览</h1>
+<p>打开一份皮肤后，先在左边选工作区，再用上方工具栏选布局。点中间画布上的按键或组件，右侧会显示它的属性。下面以小米统一圆角模板的桌面「概览」为例。</p>
+<h2 id="按编号认识编辑界面">按编号认识编辑界面</h2>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-workspace-zones.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：按图中 1 至 8 找到对应区域。左上角已固定「面板复制」，右侧正在显示拼音 9 键的面板属性。"><img src="../assets/docs/desk-workspace-zones.webp" alt="桌面编辑器区域图，分色标出导航、快捷操作、项目标题、历史与模式、画布工具栏、画布、检查器和状态栏" title="按图中 1 至 8 找到对应区域。左上角已固定「面板复制」，右侧正在显示拼音 9 键的面板属性。" width="1280" height="800" decoding="async"><span aria-hidden="true">↗</span></a>
+  <figcaption>按图中 1 至 8 找到对应区域。左上角已固定「面板复制」，右侧正在显示拼音 9 键的面板属性。</figcaption>
+</figure>
+
+<table>
+<thead>
+<tr>
+<th>图中区域</th>
+<th>在这里做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · 左侧导航</td>
+<td>打开文件、可视化编辑、查资源或源码。下方是分享和设置。各入口的用途见下表。</td>
+</tr>
+<tr>
+<td>2 · 快捷操作栏</td>
+<td>固定常用工具。打开「工具」，将「面板复制」等可固定项拖到左上角，或聚焦该项后按 <code>Alt + Enter</code>。下次点图标就能使用。</td>
+</tr>
+<tr>
+<td>3 · 项目标题</td>
+<td>看正在编辑的皮肤、扩展名和未保存标记。点击皮肤名可重命名。</td>
+</tr>
+<tr>
+<td>4 · 历史与模式</td>
+<td>用箭头撤销、重做。选「编辑模式」修改对象，选「交互预览」试按键盘、看候选和气泡。</td>
+</tr>
+<tr>
+<td>5 · 画布工具栏</td>
+<td>中央下拉切换九键、26 键、符号等布局或打开皮肤信息。两侧调整画布背景、设备、皮肤状态、横竖方向和明暗外观。</td>
+</tr>
+<tr>
+<td>6 · 编辑画布</td>
+<td>点按键选整键，点顶部整行选候选栏与工具栏，点空白处选面板。画布上沿「图层」切底图、键帽或前景。左下角换预览方式，右下角缩放。</td>
+</tr>
+<tr>
+<td>7 · 属性检查器</td>
+<td>先看标题确认当前对象，再点最右侧分组图标。可改位置、宽高、背景、前景或动作。代码按钮打开关联配置。</td>
+</tr>
+<tr>
+<td>8 · 状态栏</td>
+<td>看布局设计尺寸、画布缩放和可用的坐标、操作提示。图中 <code>1080 × 585</code> 是布局尺寸，<code>58%</code> 是查看比例。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="左侧九个入口分别做什么">左侧九个入口分别做什么</h2>
+<table>
+<thead>
+<tr>
+<th>入口</th>
+<th>打开后可以做什么</th>
+<th>跟着操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文件</td>
+<td>快速打开皮肤、从模板新建，或在最近记录和「我的皮肤」中继续编辑。</td>
+<td><a href="getting-started.html">从模板开始</a></td>
+</tr>
+<tr>
+<td>概览</td>
+<td>皮肤的主要可视化编辑界面。选布局、切图层，点画布对象改外观、位置和动作，再切交互预览试按。</td>
+<td><a href="modules.html">按模块配置一套皮肤</a></td>
+</tr>
+<tr>
+<td>资源</td>
+<td>管理皮肤内的样式、图片、图集、字体和音效。可换图、编辑切片、试听，并核对资源引用。</td>
+<td><a href="resources.html">图片、样式与音效</a></td>
+</tr>
+<tr>
+<td>动画</td>
+<td>管理和编辑动画、粒子。用时间轴看播放效果，改时长和参数，再把动效绑定给按键或组件。</td>
+<td><a href="animation.html">动效、粒子与绑定</a></td>
+</tr>
+<tr>
+<td>工具</td>
+<td>打开面板复制、布局转换、透明背景适配等快捷工具。常用项可固定到图中 2 的快捷操作栏。</td>
+<td><a href="tools.html">工具与固定操作</a></td>
+</tr>
+<tr>
+<td>源代码</td>
+<td>以配置文件为主编辑皮肤。从文件树打开 INI 或 JSON，边改源码边看画布，适合习惯手写配置、用键设预览效果的用户。</td>
+<td><a href="source.html">源码定位与编辑</a></td>
+</tr>
+<tr>
+<td>AI 设计</td>
+<td>接入模型后，用文字描述要改的对象和效果。按需要配置生图模型生成素材，再在画布核对结果。</td>
+<td><a href="ai.html">AI 设计与模型配置</a></td>
+</tr>
+<tr>
+<td>分享</td>
+<td>保存皮肤、转换格式、导出 PSD 设计稿或调用系统分享。macOS／Windows 客户端还可通过 ADB 把皮肤发送到 Android 真机测试。</td>
+<td><a href="exporting.html">保存、导出与 ADB</a></td>
+</tr>
+<tr>
+<td>设置</td>
+<td>调整软件的界面、画布、文件、源码、模型和平台集成等偏好。选分类后修改并保存。</td>
+<td><a href="tools.html#%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2">设置各页面</a></td>
+</tr>
+</tbody>
+</table>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图演示从工具面板进入面板复制、布局转换和设置</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/tools-demo.gif" alt="操作动图：动图演示从工具面板进入面板复制、布局转换和设置" loading="lazy" decoding="async">
+</details>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-files-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：文件工作区。回到这里可以继续当前项目或打开另一份皮肤。"><img src="../assets/docs/desk-files-annotated.webp" alt="键设桌面文件工作区显示最近使用、打开皮肤和内置模板" title="文件工作区。回到这里可以继续当前项目或打开另一份皮肤。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>文件工作区。回到这里可以继续当前项目或打开另一份皮肤。</figcaption>
+</figure>
+
+<h2 id="皮肤信息与布局列表">皮肤信息与布局列表</h2>
+<p>在「概览」画布工具栏中央的布局下拉中选择「皮肤信息」查看当前皮肤的资料和包内效果预览。手机从项目侧栏点皮肤卡片的资料入口。未附预览图的包会显示空状态，仍可在布局列表里打开键盘。查看后可切回某一布局继续编辑。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-skin-info.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：皮肤信息展示包里已有的效果预览。编辑布局时从下拉菜单选择对应面板。"><img src="../assets/docs/desk-skin-info.webp" alt="概览的皮肤信息页面，中间是效果预览图，右边是皮肤的资料" title="皮肤信息展示包里已有的效果预览。编辑布局时从下拉菜单选择对应面板。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>皮肤信息展示包里已有的效果预览。编辑布局时从下拉菜单选择对应面板。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从概览打开皮肤信息，再返回布局</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/skin-info-demo.gif" alt="操作动图：动图：从概览打开皮肤信息，再返回布局" loading="lazy" decoding="async">
+</details>
+
+<h2 id="中间画布与工具栏">中间画布与工具栏</h2>
+<p>顶部可切换「编辑模式／交互预览」。编辑时「图层」显示当前选择的层；键盘和手机操作见<a href="layers.html">图层预览与编辑</a>。画布工具提供设备与背景、深浅外观、横竖方向、可用状态、辅助线和安全区。底部控制缩放、锁定和预览模式。</p>
+<p>点击标题中的皮肤名可重命名，撤销／重做按钮处理皮肤修改。「未保存」提示当前项目还有待保存改动。操作完成、进度和错误会在状态区或弹窗显示。</p>
+<p>桌面的工作区按钮可长按拖动排序。在「工具」中把可固定项拖到顶部，或聚焦后按 <code>Alt + Enter</code>。固定后可拖动重排，也可按 <code>F2</code> 进入编辑再移除。更多组合见<a href="shortcuts.html#%E5%AF%BC%E8%88%AA-%E8%8F%9C%E5%8D%95%E5%92%8C%E5%9B%BA%E5%AE%9A%E5%B7%A5%E5%85%B7%E6%A0%8F">快捷键与手势</a>。</p>
+<figure class="docs-shot">
+  <div class="docs-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>KEYSKIN / WORKSPACE</span></div>
+  <a class="docs-shot-link" href="../assets/docs/desk-workspace-annotated.webp" target="_blank" rel="noopener" aria-label="在新标签页查看原图：练习一次：② 选九键，④ 选编辑模式，③ 选整体，⑥ 点 JKL，⑦ 改位置或尺寸，⑧ 核对源码。"><img src="../assets/docs/desk-workspace-annotated.webp" alt="桌面选中 JKL 后的操作入口图解，标出布局下拉、图层、编辑模式、属性与源码按钮" title="练习一次：② 选九键，④ 选编辑模式，③ 选整体，⑥ 点 JKL，⑦ 改位置或尺寸，⑧ 核对源码。" width="1280" height="800" decoding="async" loading="lazy"><span aria-hidden="true">↗</span></a>
+  <figcaption>练习一次：② 选九键，④ 选编辑模式，③ 选整体，⑥ 点 JKL，⑦ 改位置或尺寸，⑧ 核对源码。</figcaption>
+</figure>
+<details class="docs-gif">
+  <summary><span class="docs-play" aria-hidden="true"></span><span><strong>动图：从模板进入编辑，在检查器改宽度，再撤销</strong><small>GIF 演示 · 点击展开或收起</small></span></summary>
+  <img src="../assets/docs/start-demo.gif" alt="操作动图：动图：从模板进入编辑，在检查器改宽度，再撤销" loading="lazy" decoding="async">
+</details>
+
+<h2 id="右侧检查器">右侧检查器</h2>
+<p>选中面板、按键、候选栏、工具栏、气泡或资源时，检查器会展示对应的字段。顶部分组图标可切换布局、样式、文字、动画、音效或手势等类别。放大镜搜索当前对象的字段，代码按钮打开与所选对象关联的源代码。检查器边缘可拖动调整宽度。</p>
+<ul>
+<li><strong>面板</strong>。查看整体尺寸、方向和样式；「图层样式」集中显示正常／按下素材。</li>
+<li><strong>单个按键</strong>。编辑当前字段、图片引用、动作等。可编辑项取决于格式和布局。</li>
+<li><strong>多个按键</strong>。常用排列工具可对齐、分布或统一尺寸。字段值不一致时会显示混合值。</li>
+<li><strong>组件与资源</strong>。候选字、工具栏图标、气泡背景、样式和图片分别显示自己的选项。</li>
+</ul>
+<h2 id="状态-提示和弹窗">状态、提示和弹窗</h2>
+<p>图片、图层、动画、设备和布局各有选择入口。有的点选即应用，有的需要点「应用」「保存」或「另存为」。编辑皮肤时注意当前模式、布局、方向、明暗和状态。导出或替换后可展开操作日志检查结果。</p>
+<h2 id="最近文件和未保存保护">最近文件和未保存保护</h2>
+<p>从「文件」进入最近记录，点卡片重新打开。原生端可通过系统关联打开支持的文件；网页使用文件选择器。切换、覆盖或退出时若出现未保存提示，可先导出、继续编辑或按提示放弃当前修改。手机界面见<a href="mobile.html">移动端操作</a>。</p>
+      </article>
+      <nav class="docs-turn" aria-label="上一篇与下一篇"><a href="getting-started.html" class="previous"><small>上一篇</small><strong>快速上手 <span aria-hidden="true">←</span></strong></a><a href="modules.html"><small>下一篇</small><strong>按模块配置一套皮肤 <span aria-hidden="true">→</span></strong></a></nav>
+      <footer class="docs-footer"><span>键设 KeySkin · 使用文档</span><a href="../#demos">观看功能演示 <span aria-hidden="true">↗</span></a></footer>
+    </main>
+    <nav class="docs-toc" aria-label="页面目录">
+      <p>在此页面</p>
+      <ul><li><a href="#按编号认识编辑界面">按编号认识编辑界面</a></li>
+<li><a href="#左侧九个入口分别做什么">左侧九个入口分别做什么</a></li>
+<li><a href="#皮肤信息与布局列表">皮肤信息与布局列表</a></li>
+<li><a href="#中间画布与工具栏">中间画布与工具栏</a></li>
+<li><a href="#右侧检查器">右侧检查器</a></li>
+<li><a href="#状态-提示和弹窗">状态、提示和弹窗</a></li>
+<li><a href="#最近文件和未保存保护">最近文件和未保存保护</a></li></ul>
+    </nav>
+  </div>
+</body>
+</html>
